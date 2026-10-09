@@ -106,7 +106,7 @@ export default function ProfileSection() {
               </h3>
               <div className="flex flex-wrap gap-2 text-xs">
                 {[
-                  "System Design", "DSA", "LeetCode", "Python", "Java", "JavaScript", "PHP", "C", "HTML", "CSS",
+                  "System Design", "LLMs", "RAG", "DSA", "LeetCode", "Python", "Java", "JavaScript", "PHP", "C", "HTML", "CSS",
                   "MERN Stack", "Next.js", "FastAPI", "REST APIs", "Android (Java)",
                   "Three.js", "MediaPipe", "TensorFlow.js", "UI/UX Design",
                   "Git/GitHub", "VS Code", "Postman", "Vercel", "Docker"
@@ -121,7 +121,12 @@ export default function ProfileSection() {
                 <span className="w-2 h-2 rounded-full bg-[#6366F1]"></span>
                 Work Experience & Open Source
               </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                <div className="border-t border-white/10 pt-3">
+                  <div className="text-white font-medium mb-1">AI Developer Intern</div>
+                  <div className="text-[#06B6D4] text-xs mb-2">Tryneu Global (Oct '26 – Present)</div>
+                  <p className="text-zinc-400 text-xs">LLMs, RAG & AI microservices</p>
+                </div>
                 <div className="border-t border-white/10 pt-3">
                   <div className="text-white font-medium mb-1">Project Admin & Next.js Dev</div>
                   <div className="text-[#06B6D4] text-xs mb-2">Open Source Connect India (Aug '26 – Present)</div>

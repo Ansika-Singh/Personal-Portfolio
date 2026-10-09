@@ -9,6 +9,7 @@ import SkillsSection from "@/components/sections/SkillsSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
 import GameSection from "@/components/sections/GameSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
+import GithubContributionsSection from "@/components/sections/GithubContributionsSection";
 import HonorsAwardsSection from "@/components/sections/HonorsAwardsSection";
 import AchievementsGallery from "@/components/sections/AchievementsGallery";
 import PersonalGallerySection from "@/components/sections/PersonalGallerySection";
@@ -57,6 +58,7 @@ export default function Home() {
           <ProjectsSection />
           <GameSection />
           <ExperienceSection />
+          <GithubContributionsSection />
           <HonorsAwardsSection />
           <AchievementsGallery />
           <PersonalGallerySection />

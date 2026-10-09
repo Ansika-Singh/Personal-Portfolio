@@ -6,6 +6,21 @@ export default function ExperienceSection() {
   const experiences = [
     {
       id: "01",
+      company: "Tryneu Global Solutions (OPC) Pvt. Ltd.",
+      role: "AI Developer Intern",
+      type: "Internship",
+      date: "Oct 2026 – Present",
+      location: "Remote",
+      description: [
+        "Building, training, and evaluating machine learning and LLM-based models tailored to platform use cases.",
+        "Developing AI features including prompt pipelines, RAG (Retrieval-Augmented Generation) systems, and model APIs.",
+        "Collecting, cleaning, and preparing high-quality datasets for lead generation, fine-tuning, and model evaluation.",
+        "Integrating AI components and microservices seamlessly with production products and platforms."
+      ],
+      skills: ["Large Language Models (LLMs)", "RAG", "Prompt Engineering", "Machine Learning", "Model APIs", "Python"]
+    },
+    {
+      id: "02",
       company: "PHICSIT InfoTech Pvt. Ltd.",
       role: "Founder's Office Intern",
       type: "Internship",
@@ -19,7 +34,7 @@ export default function ExperienceSection() {
       skills: ["Business Strategy", "Operations", "Partnerships", "Research", "Execution"]
     },
     {
-      id: "02",
+      id: "03",
       company: "Open Source Connect India 2026",
       role: "Project Admin & Next.js Developer",
       type: "Open Source Leadership",
@@ -33,7 +48,7 @@ export default function ExperienceSection() {
       skills: ["Project Administration", "Next.js", "React", "Open Source", "System Design", "Community Leadership"]
     },
     {
-      id: "03",
+      id: "04",
       company: "Social Winter of Code (SWOC)",
       role: "Open Source Contributor",
       type: "Open Source",
@@ -47,7 +62,7 @@ export default function ExperienceSection() {
       skills: ["Open Source", "Git & GitHub", "React", "JavaScript", "Problem Solving", "Collaboration"]
     },
     {
-      id: "04",
+      id: "05",
       company: "One Tappe (Tappverse)",
       role: "Back End Developer",
       type: "Active Role",
@@ -61,7 +76,7 @@ export default function ExperienceSection() {
       skills: ["MERN Stack", "System Design", "REST APIs", "Node.js", "AI Integration"]
     },
     {
-      id: "05",
+      id: "06",
       company: "NoviTech R&D",
       role: "Full Stack Development Intern",
       type: "Internship",
@@ -75,7 +90,7 @@ export default function ExperienceSection() {
       skills: ["MERN Stack", "MongoDB", "Express.js", "React.js", "Node.js"]
     },
     {
-      id: "06",
+      id: "07",
       company: "DevStack Technologies",
       role: "Web Developer Intern",
       type: "Internship",
@@ -89,7 +104,7 @@ export default function ExperienceSection() {
       skills: ["HTML5", "CSS3", "JavaScript", "Responsive Design"]
     },
     {
-      id: "07",
+      id: "08",
       company: "InAmigos Foundation",
       role: "Visual Design & Content Intern",
       type: "Internship",

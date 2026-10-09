@@ -19,7 +19,7 @@ export default function SkillsSection() {
       icon: <Database size={20} />,
       color: "from-emerald-500 to-teal-500",
       skills: [
-        "System Design", "Scalable Web Architecture", "REST APIs",
+        "System Design", "Scalable Web Architecture", "REST APIs", "Model APIs",
         "MongoDB", "Express.js", "React.js", "Node.js", "Next.js", "FastAPI"
       ],
     },
@@ -28,7 +28,7 @@ export default function SkillsSection() {
       icon: <Smartphone size={20} />,
       color: "from-pink-500 to-pink-500",
       skills: [
-        "Android (Java)", "Agentic AI", "Gen AI", "AI / ML", "TensorFlow.js",
+        "LLMs", "RAG Systems", "Prompt Pipelines", "Agentic AI", "Gen AI", "AI / ML", "TensorFlow.js",
         "MediaPipe", "UI/UX Design", "Visual Design", "Content Writing"
       ],
     },
