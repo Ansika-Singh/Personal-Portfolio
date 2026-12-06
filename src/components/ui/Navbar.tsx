@@ -27,7 +27,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#12070B]/90 backdrop-blur-md border-b border-[#C83E59]/30 shadow-[0_8px_28px_rgba(12,4,8,0.45)]">
+    <header className="relative z-50 w-full bg-[#12070B]/95 backdrop-blur-md border-b border-[#C83E59]/30 shadow-[0_8px_28px_rgba(12,4,8,0.45)]">
       <motion.nav 
         initial={{ y: -40, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}

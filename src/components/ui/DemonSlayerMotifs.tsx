@@ -157,6 +157,35 @@ export function HeroDemonSlayerBackdrop() {
   );
 }
 
+export function SeigaihaWaveDivider() {
+  return (
+    <div className="relative w-full h-24 sm:h-36 md:h-44 overflow-hidden select-none pointer-events-none -mb-px" aria-hidden="true">
+      <svg viewBox="0 0 1440 180" preserveAspectRatio="none" className="w-full h-full block">
+        <defs>
+          <pattern id="wave-crest" width="72" height="36" patternUnits="userSpaceOnUse">
+            <circle cx="36" cy="36" r="34" fill="#9F1239" stroke="#F8EDE3" strokeOpacity="0.22" strokeWidth="1.5" />
+            <circle cx="36" cy="36" r="24" fill="#6D0E29" stroke="#F8EDE3" strokeOpacity="0.18" strokeWidth="1.2" />
+            <circle cx="36" cy="36" r="14" fill="#3B0817" stroke="#E6B88A" strokeOpacity="0.25" strokeWidth="1.2" />
+            <circle cx="0" cy="18" r="34" fill="#881337" stroke="#F8EDE3" strokeOpacity="0.2" strokeWidth="1.5" />
+            <circle cx="72" cy="18" r="34" fill="#881337" stroke="#F8EDE3" strokeOpacity="0.2" strokeWidth="1.5" />
+            <circle cx="0" cy="18" r="22" fill="#4C0B1E" stroke="#F8EDE3" strokeOpacity="0.15" strokeWidth="1.2" />
+            <circle cx="72" cy="18" r="22" fill="#4C0B1E" stroke="#F8EDE3" strokeOpacity="0.15" strokeWidth="1.2" />
+          </pattern>
+        </defs>
+        <path
+          d="M0,45 C140,120 310,135 510,118 C720,100 940,150 1160,124 C1310,106 1395,70 1440,54 L1440,180 L0,180 Z"
+          fill="url(#wave-crest)"
+        />
+        <path
+          d="M0,88 C190,150 420,145 690,136 C950,128 1190,162 1440,108 L1440,180 L0,180 Z"
+          fill="#17090E"
+          fillOpacity="0.88"
+        />
+      </svg>
+    </div>
+  );
+}
+
 export function CorpsSeal({ className = "w-14 h-14" }: { className?: string }) {
   return (
     <div

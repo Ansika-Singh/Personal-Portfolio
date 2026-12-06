@@ -97,7 +97,7 @@ export default function HeroSection() {
         {/* Mobile Crimson Moon, Pagoda, Torii & Sakura Visual Card */}
         <div className="md:hidden relative w-full rounded-2xl overflow-hidden border border-[#C83E59]/45 shadow-[0_14px_38px_rgba(225,29,72,0.25)]">
           <img
-            src="/images/hero-moon-sky.jpg"
+            src="/images/hero-moon-hd.jpg"
             alt="Crimson moon, pagoda, torii gate, and sakura night sky"
             className="w-full h-56 sm:h-72 object-cover object-right-top"
           />
