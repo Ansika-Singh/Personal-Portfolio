@@ -24,7 +24,7 @@ export default function HeroSection() {
   return (
     <section 
       id="hero"
-      className="relative w-full min-h-[520px] md:min-h-[600px] lg:min-h-[660px] flex flex-col justify-center pt-10 sm:pt-14 lg:pt-16 pb-12 sm:pb-16"
+      className="relative w-full min-h-[580px] md:min-h-[650px] lg:min-h-[700px] flex flex-col justify-center pt-24 sm:pt-28 lg:pt-32 pb-12 sm:pb-16"
     >
       <div className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 lg:gap-10 w-full">
         {/* Left Column: Introduction */}

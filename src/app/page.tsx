@@ -39,23 +39,23 @@ export default function Home() {
   }, [introFinished]);
 
   return (
-    <main className="relative w-full min-h-screen bg-[#F6EDE2] text-[#1E1216] font-sans selection:bg-[#E11D48]/20 selection:text-[#881337] overflow-x-clip">
-      <AnimatePresence>
-        {!introFinished && (
-          <motion.div 
-            key="intro"
-            exit={{ opacity: 0 }} 
-            transition={{ duration: 0.5 }}
-            className="fixed inset-0 z-50"
-          >
-            <IntroAnimation onComplete={() => setIntroFinished(true)} />
-          </motion.div>
-        )}
-      </AnimatePresence>
-
+    <>
       {introFinished && <Navbar />}
+      <main className="relative w-full min-h-screen bg-[#F6EDE2] text-[#1E1216] font-sans selection:bg-[#E11D48]/20 selection:text-[#881337] overflow-x-clip">
+        <AnimatePresence>
+          {!introFinished && (
+            <motion.div 
+              key="intro"
+              exit={{ opacity: 0 }} 
+              transition={{ duration: 0.5 }}
+              className="fixed inset-0 z-50"
+            >
+              <IntroAnimation onComplete={() => setIntroFinished(true)} />
+            </motion.div>
+          )}
+        </AnimatePresence>
 
-      <div className={`w-full transition-opacity duration-1000 ${introFinished ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
+        <div className={`w-full transition-opacity duration-1000 ${introFinished ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
         {/* Band 1: Hero — Crisp HD Crimson Moon, Pagoda, Torii Gate & Sakura Sky */}
         <div className="relative w-full bg-[#0B0407] text-[#F8EDE3] overflow-x-clip">
           {/* Desktop / Tablet full-bleed HD artwork */}
@@ -154,7 +154,8 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </div>
-    </main>
+        </div>
+      </main>
+    </>
   );
 }

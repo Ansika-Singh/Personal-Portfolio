@@ -22,12 +22,13 @@ export default function Navbar() {
     setMobileMenuOpen(false);
     const target = document.querySelector(href);
     if (target) {
-      target.scrollIntoView({ behavior: "smooth" });
+      const y = target.getBoundingClientRect().top + window.scrollY - 76;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
     }
   };
 
   return (
-    <header className="relative z-50 w-full bg-[#12070B]/95 backdrop-blur-md border-b border-[#C83E59]/30 shadow-[0_8px_28px_rgba(12,4,8,0.45)]">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full bg-[#12070B]/92 backdrop-blur-md border-b border-[#C83E59]/35 shadow-[0_8px_28px_rgba(12,4,8,0.5)]">
       <motion.nav 
         initial={{ y: -40, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
