@@ -32,8 +32,14 @@ export default function Home() {
   }, [introFinished]);
 
   return (
-    <main className="relative w-full min-h-screen bg-[#0a0b0e] text-zinc-300 font-sans selection:bg-cyan-500/30 overflow-x-clip">
-      
+    <main className="relative w-full min-h-screen bg-gradient-to-br from-[#FFF7F2] via-[#FDF2F8] to-[#EEF8FF] text-slate-700 font-sans selection:bg-pink-200/70 selection:text-slate-900 overflow-x-clip">
+      {/* Subtle pastel ambient backdrop */}
+      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+        <div className="absolute -top-24 -left-24 w-[42vw] h-[42vw] min-w-[260px] min-h-[260px] rounded-full bg-pink-200/45 blur-3xl"></div>
+        <div className="absolute top-1/3 -right-24 w-[40vw] h-[40vw] min-w-[260px] min-h-[260px] rounded-full bg-sky-200/45 blur-3xl"></div>
+        <div className="absolute -bottom-24 left-1/4 w-[45vw] h-[45vw] min-w-[260px] min-h-[260px] rounded-full bg-[#FDE4D2]/60 blur-3xl"></div>
+      </div>
+
       <AnimatePresence>
         {!introFinished && (
           <motion.div 
@@ -50,8 +56,8 @@ export default function Home() {
       <div className={`w-full transition-opacity duration-1000 ${introFinished ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
         <Navbar />
         
-        {/* Main Layout Container with strict vertical flow */}
-        <div className="flex flex-col space-y-16 sm:space-y-24 md:space-y-28 max-w-6xl mx-auto w-full px-4 sm:px-6 py-12 sm:py-20 relative z-10 overflow-x-clip">
+        {/* Main Layout Container with responsive width across phone, tablet, laptop, desktop */}
+        <div className="flex flex-col space-y-14 sm:space-y-20 lg:space-y-24 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 py-10 sm:py-16 lg:py-20 relative z-10 overflow-x-clip">
           <HeroSection />
           <AboutSection />
           <SkillsSection />

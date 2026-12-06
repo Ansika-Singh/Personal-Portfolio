@@ -18,59 +18,59 @@ export default function ContactSection() {
       id="contact"
       className="w-full relative flex flex-col items-center"
     >
-      <div className="w-full max-w-4xl bg-zinc-900/60 backdrop-blur-lg border border-white/10 rounded-3xl p-5 sm:p-8 md:p-12 shadow-2xl relative overflow-hidden">
+      <div className="w-full max-w-4xl bg-[#FFFBF8]/85 backdrop-blur-lg border border-pink-200/80 rounded-3xl p-5 sm:p-8 md:p-12 shadow-[0_14px_40px_rgba(219,154,154,0.16)] relative overflow-hidden">
         {/* Ambient background glow inside the container */}
-        <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(6,182,212,0.1)_0%,transparent_60%)] -z-10 blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(99,102,241,0.1)_0%,transparent_60%)] -z-10 blur-3xl"></div>
+        <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(125,211,252,0.22)_0%,transparent_65%)] -z-10 blur-3xl"></div>
+        <div className="absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(249,168,212,0.24)_0%,transparent_65%)] -z-10 blur-3xl"></div>
 
         <div className="text-center mb-8 sm:mb-12">
-          <h3 className="text-2xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-2 sm:mb-4">Let's Connect</h3>
-          <p className="text-zinc-400 text-xs sm:text-base max-w-lg mx-auto">
+          <h3 className="text-2xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight mb-2 sm:mb-4">Let&apos;s Connect</h3>
+          <p className="text-slate-600 text-xs sm:text-base max-w-lg mx-auto">
             Whether you have a question, a project idea, or just want to say hi, my inbox is always open.
           </p>
         </div>
 
         <div className="flex flex-col items-center justify-center">
           {/* Contact Details */}
-          <div className="flex flex-col justify-center space-y-6 sm:space-y-8 w-full max-w-md bg-white/5 p-4 sm:p-8 rounded-2xl border border-white/10">
+          <div className="flex flex-col justify-center space-y-6 sm:space-y-8 w-full max-w-md bg-[#FFF5F0]/80 p-4 sm:p-8 rounded-2xl border border-pink-200/75 shadow-sm">
             <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-cyan-500/10 text-cyan-400 shrink-0">
+              <div className="p-2.5 sm:p-3 rounded-full bg-sky-100 text-sky-700 shrink-0">
                 <Mail size={20} className="sm:w-6 sm:h-6" />
               </div>
               <div className="min-w-0 flex-1">
-                <h5 className="text-[11px] sm:text-sm font-mono text-zinc-500 uppercase tracking-wider mb-0.5 sm:mb-1">Email</h5>
-                <a href="mailto:ansikasingh2604@gmail.com" className="text-white hover:text-cyan-400 text-sm sm:text-base md:text-lg font-medium transition-colors break-all">
+                <h5 className="text-[11px] sm:text-sm font-mono text-slate-500 uppercase tracking-wider mb-0.5 sm:mb-1">Email</h5>
+                <a href="mailto:ansikasingh2604@gmail.com" className="text-slate-900 hover:text-sky-700 text-sm sm:text-base md:text-lg font-medium transition-colors break-all">
                   ansikasingh2604@gmail.com
                 </a>
               </div>
             </div>
 
             <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-emerald-500/10 text-emerald-400 shrink-0">
+              <div className="p-2.5 sm:p-3 rounded-full bg-pink-100 text-rose-700 shrink-0">
                 <MapPin size={20} className="sm:w-6 sm:h-6" />
               </div>
               <div>
-                <h5 className="text-[11px] sm:text-sm font-mono text-zinc-500 uppercase tracking-wider mb-0.5 sm:mb-1">Location</h5>
-                <p className="text-white text-sm sm:text-base md:text-lg font-medium">Bangalore, Karnataka, India</p>
+                <h5 className="text-[11px] sm:text-sm font-mono text-slate-500 uppercase tracking-wider mb-0.5 sm:mb-1">Location</h5>
+                <p className="text-slate-900 text-sm sm:text-base md:text-lg font-medium">Bangalore, Karnataka, India</p>
               </div>
             </div>
 
             <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-blue-500/10 text-blue-400 shrink-0">
+              <div className="p-2.5 sm:p-3 rounded-full bg-[#FDE4D2] text-amber-800 shrink-0">
                 <GraduationCap size={20} className="sm:w-6 sm:h-6" />
               </div>
               <div>
-                <h5 className="text-[11px] sm:text-sm font-mono text-zinc-500 uppercase tracking-wider mb-0.5 sm:mb-1">Education</h5>
-                <p className="text-white text-xs sm:text-sm md:text-base font-medium">B.E. Information Science, Cambridge Institute of Technology</p>
+                <h5 className="text-[11px] sm:text-sm font-mono text-slate-500 uppercase tracking-wider mb-0.5 sm:mb-1">Education</h5>
+                <p className="text-slate-900 text-xs sm:text-sm md:text-base font-medium">B.E. Information Science, Cambridge Institute of Technology</p>
               </div>
             </div>
 
-            <div className="pt-6 mt-2 border-t border-white/10 flex items-center justify-center gap-6">
+            <div className="pt-6 mt-2 border-t border-pink-200/70 flex items-center justify-center gap-6">
               <a 
                 href="https://github.com/Ansika-Singh" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="p-3 rounded-full bg-zinc-800 text-white hover:bg-white hover:text-zinc-950 transition-all duration-300"
+                className="p-3 rounded-full bg-white border border-pink-200 text-slate-700 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm"
                 aria-label="GitHub"
               >
                 <GithubIcon size={20} />
@@ -79,7 +79,7 @@ export default function ContactSection() {
                 href="https://www.linkedin.com/in/ansika-singh-992b22388" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="p-3 rounded-full bg-zinc-800 text-white hover:bg-[#0A66C2] hover:text-white transition-all duration-300"
+                className="p-3 rounded-full bg-white border border-sky-200 text-slate-700 hover:bg-[#0A66C2] hover:text-white transition-all duration-300 shadow-sm"
                 aria-label="LinkedIn"
               >
                 <LinkedinIcon size={20} />
@@ -88,7 +88,7 @@ export default function ContactSection() {
                 href="https://leetcode.com/u/Ansika2694/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="p-3 rounded-full bg-zinc-800 text-white hover:bg-[#FFA116] hover:text-white transition-all duration-300"
+                className="p-3 rounded-full bg-white border border-pink-200 text-slate-700 hover:bg-[#FFA116] hover:text-white transition-all duration-300 shadow-sm"
                 aria-label="LeetCode"
               >
                 <LeetCode size={20} />
@@ -99,9 +99,9 @@ export default function ContactSection() {
       </div>
 
       {/* Footer */}
-      <footer className="mt-20 text-center pb-8">
-        <p className="text-zinc-500 text-sm">
-          © 2026 Ansika Singh. Built with Next.js & Tailwind CSS.
+      <footer className="mt-16 text-center pb-8">
+        <p className="text-slate-500 text-sm">
+          © 2026 Ansika Singh. Built with Next.js &amp; Tailwind CSS.
         </p>
       </footer>
     </section>

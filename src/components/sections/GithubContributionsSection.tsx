@@ -8,34 +8,34 @@ const GithubIcon = ({ size = 20 }: { size?: number }) => (
 
 export default function GithubContributionsSection() {
   return (
-    <section id="contributions" className="w-full relative mt-12 sm:mt-20 mb-12 sm:mb-20">
-      <div className="mb-8 sm:mb-12">
-        <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight mb-2 sm:mb-4 flex items-center gap-3">
-          <span className="w-8 sm:w-12 h-[2px] bg-cyan-500"></span>
-          Open Source & Contribution Graph
+    <section id="contributions" className="w-full relative mt-8 sm:mt-16 mb-8 sm:mb-16">
+      <div className="mb-6 sm:mb-10">
+        <h3 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mb-2 sm:mb-4 flex items-center gap-3">
+          <span className="w-8 sm:w-12 h-[2px] bg-gradient-to-r from-pink-400 via-[#F4C2A6] to-sky-400"></span>
+          Open Source &amp; Contribution Graph
         </h3>
-        <p className="text-zinc-400 text-xs sm:text-sm max-w-2xl">
+        <p className="text-slate-600 text-xs sm:text-sm max-w-2xl">
           Live GitHub activity and contribution streak tracking open-source pull requests, code reviews, and project development.
         </p>
       </div>
 
-      <div className="bg-zinc-900/60 backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden hover:border-cyan-500/50 transition-all duration-300 group shadow-2xl">
+      <div className="bg-[#FFFBF8]/85 backdrop-blur-lg border border-pink-200/75 rounded-2xl overflow-hidden hover:border-sky-300 transition-all duration-300 group shadow-[0_10px_30px_rgba(219,154,154,0.14)]">
         {/* Terminal Header */}
-        <div className="bg-zinc-950/80 border-b border-white/10 px-4 sm:px-6 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="w-3 h-3 rounded-full bg-red-500/80"></span>
-            <span className="w-3 h-3 rounded-full bg-yellow-500/80"></span>
-            <span className="w-3 h-3 rounded-full bg-green-500/80"></span>
-            <span className="ml-2 font-mono text-[11px] sm:text-xs text-zinc-400 flex items-center gap-1.5">
-              <Terminal size={14} className="text-cyan-400" />
-              ansika@github ~ $ ./contributions.sh --game snake
+        <div className="bg-gradient-to-r from-[#FDF2F8] via-[#FFF4EE] to-[#EFF8FF] border-b border-pink-200/70 px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-rose-400 shrink-0"></span>
+            <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-amber-300 shrink-0"></span>
+            <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-sky-400 shrink-0"></span>
+            <span className="ml-1 sm:ml-2 font-mono text-[11px] sm:text-xs text-slate-600 flex items-center gap-1.5 truncate">
+              <Terminal size={14} className="text-sky-600 shrink-0" />
+              <span className="truncate">ansika@github ~ $ ./contributions.sh --game snake</span>
             </span>
           </div>
           <a
             href="https://github.com/Ansika-Singh"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 text-xs text-cyan-400 hover:text-cyan-300 font-mono transition-colors"
+            className="flex items-center gap-1.5 text-xs text-sky-700 hover:text-rose-600 font-mono transition-colors shrink-0"
           >
             <span>@Ansika-Singh</span>
             <ExternalLink size={12} />
@@ -43,45 +43,35 @@ export default function GithubContributionsSection() {
         </div>
 
         {/* Snake Graph Display */}
-        <div className="p-4 sm:p-6 md:p-8 flex flex-col items-center justify-center bg-[#0a0d12]/90">
-          <div className="w-full max-w-4xl overflow-x-auto pb-2 flex justify-center">
-            <picture className="min-w-[650px] sm:min-w-0 w-full flex justify-center">
-              <source
-                media="(prefers-color-scheme: dark)"
-                srcSet="https://raw.githubusercontent.com/Ansika-Singh/Ansika-Singh/output/snake-dark.svg"
-              />
-              <source
-                media="(prefers-color-scheme: light)"
-                srcSet="https://raw.githubusercontent.com/Ansika-Singh/Ansika-Singh/output/snake.svg"
-              />
-              <img
-                alt="Ansika's GitHub contribution snake animation"
-                src="https://raw.githubusercontent.com/Ansika-Singh/Ansika-Singh/output/snake-dark.svg"
-                className="w-full max-w-4xl h-auto"
-                loading="lazy"
-              />
-            </picture>
+        <div className="p-4 sm:p-6 md:p-8 flex flex-col items-center justify-center bg-[#FFFDFB]">
+          <div className="w-full overflow-x-auto pb-2 flex justify-center">
+            <img
+              alt="Ansika's GitHub contribution snake animation"
+              src="https://raw.githubusercontent.com/Ansika-Singh/Ansika-Singh/output/snake.svg"
+              className="w-full max-w-4xl h-auto min-w-[460px] sm:min-w-0"
+              loading="lazy"
+            />
           </div>
 
           {/* Highlights Row */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 w-full mt-6 pt-6 border-t border-white/5">
-            <div className="bg-white/5 border border-white/5 rounded-xl p-3 flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-cyan-500/10 text-cyan-400">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 w-full mt-6 pt-6 border-t border-pink-200/60">
+            <div className="bg-[#FFF5F0] border border-pink-200/70 rounded-xl p-3.5 flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-sky-100 text-sky-700">
                 <GitBranch size={16} />
               </div>
               <div>
-                <p className="text-xs font-bold text-white">Project Admin</p>
-                <p className="text-[11px] text-zinc-400 font-mono">Open Source Connect India</p>
+                <p className="text-xs font-bold text-slate-900">Project Admin</p>
+                <p className="text-[11px] text-slate-600 font-mono">Open Source Connect India</p>
               </div>
             </div>
 
-            <div className="bg-white/5 border border-white/5 rounded-xl p-3 flex items-center gap-3">
-              <div className="p-2 rounded-lg bg-pink-500/10 text-pink-400">
+            <div className="bg-pink-50/70 border border-pink-200/70 rounded-xl p-3.5 flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-pink-100 text-rose-700">
                 <Star size={16} />
               </div>
               <div>
-                <p className="text-xs font-bold text-white">Active Contributor</p>
-                <p className="text-[11px] text-zinc-400 font-mono">Social Winter of Code (SWOC)</p>
+                <p className="text-xs font-bold text-slate-900">Active Contributor</p>
+                <p className="text-[11px] text-slate-600 font-mono">Social Winter of Code (SWOC)</p>
               </div>
             </div>
 
@@ -89,20 +79,20 @@ export default function GithubContributionsSection() {
               href="https://github.com/Ansika-Singh"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-cyan-500/10 border border-cyan-500/20 hover:bg-cyan-500/20 transition-all rounded-xl p-3 flex items-center justify-between group/link"
+              className="bg-sky-50/90 border border-sky-200 hover:bg-sky-100/80 transition-all rounded-xl p-3.5 flex items-center justify-between group/link"
             >
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-lg bg-cyan-500/20 text-cyan-300">
+                <div className="p-2 rounded-lg bg-sky-200/70 text-sky-800">
                   <GithubIcon size={16} />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-white group-hover/link:text-cyan-300 transition-colors">
+                  <p className="text-xs font-bold text-slate-900 group-hover/link:text-sky-700 transition-colors">
                     Explore Repositories
                   </p>
-                  <p className="text-[11px] text-zinc-400 font-mono">github.com/Ansika-Singh</p>
+                  <p className="text-[11px] text-slate-600 font-mono">github.com/Ansika-Singh</p>
                 </div>
               </div>
-              <ExternalLink size={14} className="text-cyan-400 group-hover/link:translate-x-0.5 transition-transform" />
+              <ExternalLink size={14} className="text-sky-700 group-hover/link:translate-x-0.5 transition-transform" />
             </a>
           </div>
         </div>

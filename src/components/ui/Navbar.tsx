@@ -26,21 +26,21 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-50 w-[92%] sm:w-auto max-w-lg flex flex-col items-center">
+    <header className="fixed top-3 sm:top-5 left-1/2 -translate-x-1/2 z-50 w-[94%] sm:w-auto max-w-4xl flex flex-col items-center">
       <motion.nav 
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="w-full sm:w-auto bg-zinc-900/90 backdrop-blur-md border border-white/10 px-4 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-2xl flex items-center justify-between sm:justify-start gap-4 sm:gap-6"
+        className="w-full sm:w-auto bg-[#FFFBF8]/85 backdrop-blur-md border border-pink-200/80 px-4 sm:px-6 py-2.5 sm:py-3 rounded-full shadow-[0_8px_30px_rgba(219,154,154,0.18)] flex items-center justify-between sm:justify-center gap-3 sm:gap-5 lg:gap-7"
       >
-        {/* Desktop Links */}
-        <ul className="hidden md:flex items-center gap-5 lg:gap-6">
+        {/* Desktop & Tablet Links */}
+        <ul className="hidden md:flex items-center gap-4 lg:gap-6 whitespace-nowrap">
           {links.map((link) => (
             <li key={link.name}>
               <a 
                 href={link.href} 
                 onClick={(e) => handleScroll(e, link.href)}
-                className="text-xs lg:text-sm font-medium text-zinc-400 hover:text-cyan-400 transition-colors"
+                className="text-xs lg:text-sm font-semibold text-slate-700 hover:text-sky-600 transition-colors"
               >
                 {link.name}
               </a>
@@ -51,7 +51,7 @@ export default function Navbar() {
         {/* Mobile Menu Toggle Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden flex items-center gap-1.5 text-xs font-semibold text-zinc-300 hover:text-white bg-white/5 border border-white/10 px-3 py-1.5 rounded-full"
+          className="md:hidden flex items-center gap-1.5 text-xs font-semibold text-slate-700 hover:text-slate-900 bg-pink-50 border border-pink-200 px-3 py-1.5 rounded-full"
           aria-label="Toggle Navigation Menu"
         >
           {mobileMenuOpen ? <X size={16} /> : <Menu size={16} />}
@@ -64,7 +64,7 @@ export default function Navbar() {
           download="Ansika_Singh_Resume.pdf"
           target="_blank" 
           rel="noopener noreferrer"
-          className="flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-cyan-500 to-pink-500 hover:from-cyan-400 hover:to-pink-400 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full transition-all shadow-[0_0_15px_rgba(6,182,212,0.4)] hover:shadow-[0_0_25px_rgba(6,182,212,0.6)]"
+          className="flex items-center gap-1.5 sm:gap-2 bg-gradient-to-r from-[#F9A8D4] via-[#FCD5C5] to-[#7DD3FC] hover:from-[#F472B6] hover:to-[#38BDF8] text-slate-900 text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full transition-all shadow-sm hover:shadow-md whitespace-nowrap"
         >
           <Download size={14} className="sm:w-4 sm:h-4" />
           <span>Resume</span>
@@ -79,14 +79,14 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden mt-2 w-full bg-zinc-950/95 backdrop-blur-xl border border-white/15 rounded-2xl p-4 shadow-2xl flex flex-col gap-1"
+            className="md:hidden mt-2 w-full bg-[#FFFBF8]/95 backdrop-blur-xl border border-pink-200/80 rounded-2xl p-4 shadow-xl flex flex-col gap-1"
           >
             {links.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleScroll(e, link.href)}
-                className="text-sm font-medium text-zinc-300 hover:text-cyan-400 px-3 py-2 rounded-lg hover:bg-white/5 transition-all"
+                className="text-sm font-semibold text-slate-700 hover:text-sky-600 px-3 py-2.5 rounded-lg hover:bg-pink-50/80 transition-all"
               >
                 {link.name}
               </a>

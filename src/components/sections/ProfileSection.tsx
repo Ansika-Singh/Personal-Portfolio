@@ -124,7 +124,7 @@ export default function ProfileSection() {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
                 <div className="border-t border-white/10 pt-3">
                   <div className="text-white font-medium mb-1">AI Developer Intern</div>
-                  <div className="text-[#06B6D4] text-xs mb-2">Tryneu Global (Oct '26 – Present)</div>
+                  <div className="text-[#06B6D4] text-xs mb-2">Tryneu Global (TechVruk) (Oct '26 – Present)</div>
                   <p className="text-zinc-400 text-xs">LLMs, RAG & AI microservices</p>
                 </div>
                 <div className="border-t border-white/10 pt-3">

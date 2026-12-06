@@ -37,19 +37,20 @@ export default function ExperienceSection() {
     },
     {
       id: "02",
-      company: "TechVruk",
-      role: "Technical & AI Systems Intern",
+      company: "Tryneu Global Solutions (OPC) Pvt. Ltd. (TechVruk)",
+      role: "AI Developer Intern",
       type: "Internship",
       date: "Oct 2026 – Present",
       location: "Remote",
       description: [
-        "Earned this internship by submitting ResearchPilot in the TechVruk AI Agentic System Hackathon, finishing among the Top 10 teams, and being directly contacted by TechVruk.",
+        "Earned this internship by submitting ResearchPilot in the TechVruk AI Agentic System Hackathon, finishing among the Top 10 teams, and being directly contacted by the team.",
         "Awarded the Top Performer Certificate of Achievement in the AI Agentic System Challenge for exceptional creativity, high-quality content, and consistent contribution.",
-        "Building AI agentic workflows, technical research, and community-driven engineering solutions."
+        "Building, training, and evaluating machine learning and LLM-based models, prompt pipelines, RAG (Retrieval-Augmented Generation) systems, and model APIs.",
+        "Collecting, cleaning, and preparing high-quality datasets and integrating AI components and microservices seamlessly into production products."
       ],
-      skills: ["Agentic AI Systems", "Hackathon Top 10", "LLMs", "AI Engineering", "Technical Content"],
+      skills: ["Large Language Models (LLMs)", "RAG", "Agentic AI", "Prompt Engineering", "Machine Learning", "Model APIs", "Python"],
       proofImage: "/achievements/techvruk_top_performer.png",
-      proofLabel: "Top Performer Certificate – TechVruk AI Agentic System Challenge"
+      proofLabel: "Top Performer Certificate – TechVruk (Tryneu Global)"
     },
     {
       id: "03",
@@ -69,21 +70,6 @@ export default function ExperienceSection() {
     },
     {
       id: "04",
-      company: "Tryneu Global Solutions (OPC) Pvt. Ltd.",
-      role: "AI Developer Intern",
-      type: "Internship",
-      date: "Oct 2026 – Present",
-      location: "Remote",
-      description: [
-        "Building, training, and evaluating machine learning and LLM-based models tailored to platform use cases.",
-        "Developing AI features including prompt pipelines, RAG (Retrieval-Augmented Generation) systems, and model APIs.",
-        "Collecting, cleaning, and preparing high-quality datasets for lead generation, fine-tuning, and model evaluation.",
-        "Integrating AI components and microservices seamlessly with production products and platforms."
-      ],
-      skills: ["Large Language Models (LLMs)", "RAG", "Prompt Engineering", "Machine Learning", "Model APIs", "Python"]
-    },
-    {
-      id: "05",
       company: "PHICSIT InfoTech Pvt. Ltd.",
       role: "Founder's Office Intern",
       type: "Internship",
@@ -97,7 +83,7 @@ export default function ExperienceSection() {
       skills: ["Business Strategy", "Operations", "Partnerships", "Research", "Execution"]
     },
     {
-      id: "06",
+      id: "05",
       company: "Open Source Connect India 2026",
       role: "Project Admin & Next.js Developer",
       type: "Open Source Leadership",
@@ -111,7 +97,7 @@ export default function ExperienceSection() {
       skills: ["Project Administration", "Next.js", "React", "Open Source", "System Design", "Community Leadership"]
     },
     {
-      id: "07",
+      id: "06",
       company: "Social Winter of Code (SWOC)",
       role: "Open Source Contributor",
       type: "Open Source",
@@ -125,21 +111,7 @@ export default function ExperienceSection() {
       skills: ["Open Source", "Git & GitHub", "React", "JavaScript", "Problem Solving", "Collaboration"]
     },
     {
-      id: "08",
-      company: "One Tappe (Tappverse)",
-      role: "Back End Developer",
-      type: "Active Role",
-      date: "Aug 2026 – Present",
-      location: "Remote",
-      description: [
-        "Contributing to MERN stack web development and robust system architecture.",
-        "Engineering REST APIs for seamless data flow and integration.",
-        "Implementing AI/LLM-powered recommendation and support features to enhance user experience."
-      ],
-      skills: ["MERN Stack", "System Design", "REST APIs", "Node.js", "AI Integration"]
-    },
-    {
-      id: "09",
+      id: "07",
       company: "NoviTech R&D",
       role: "Full Stack Development Intern",
       type: "Internship",
@@ -153,7 +125,7 @@ export default function ExperienceSection() {
       skills: ["MERN Stack", "MongoDB", "Express.js", "React.js", "Node.js"]
     },
     {
-      id: "10",
+      id: "08",
       company: "DevStack Technologies",
       role: "Web Developer Intern",
       type: "Internship",
@@ -167,7 +139,7 @@ export default function ExperienceSection() {
       skills: ["HTML5", "CSS3", "JavaScript", "Responsive Design"]
     },
     {
-      id: "11",
+      id: "09",
       company: "InAmigos Foundation",
       role: "Visual Design & Content Intern",
       type: "Internship",
@@ -183,93 +155,91 @@ export default function ExperienceSection() {
   ];
 
   return (
-    <section id="experience" className="w-full relative mt-12 sm:mt-20 mb-12 sm:mb-20 overflow-x-clip selection:bg-cyan-500/30">
-      <div className="mb-12 sm:mb-20 md:mb-24 flex flex-col items-center text-center px-2">
-        <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight mb-4">
+    <section id="experience" className="w-full relative mt-8 sm:mt-16 mb-8 sm:mb-16 overflow-x-clip selection:bg-pink-200/70">
+      <div className="mb-10 sm:mb-16 md:mb-20 flex flex-col items-center text-center px-2">
+        <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 tracking-tight mb-4">
           Professional Trajectory
         </h2>
-        <div className="flex items-center gap-4 opacity-60">
-          <div className="h-[1px] w-8 sm:w-12 bg-cyan-500"></div>
-          <p className="text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3rem] uppercase text-cyan-400 font-bold">
-            Experience & Impact
+        <div className="flex items-center gap-4">
+          <div className="h-[1.5px] w-8 sm:w-12 bg-pink-400"></div>
+          <p className="text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3rem] uppercase text-sky-700 font-bold">
+            Experience &amp; Impact
           </p>
-          <div className="h-[1px] w-8 sm:w-12 bg-cyan-500"></div>
+          <div className="h-[1.5px] w-8 sm:w-12 bg-sky-400"></div>
         </div>
       </div>
 
-      <div className="max-w-4xl mx-auto relative pb-8 sm:pb-16 md:pb-28">
+      <div className="max-w-5xl w-full mx-auto relative pb-8 sm:pb-16 md:pb-24">
         {experiences.map((exp, index) => {
-          // Dynamic calculation for sticky flashcard stacking
-          const topPosition = 76 + index * 26;
           const zIndex = 10 + index;
           
           return (
             <div 
               key={exp.id}
               style={{
-                top: `${topPosition}px`,
                 zIndex,
+                ['--card-index' as string]: index,
               }}
-              className={`sticky transition-all duration-300 ${
-                index === experiences.length - 1 ? 'mb-0' : 'mb-16 sm:mb-24 md:mb-28'
+              className={`sticky top-[calc(58px+var(--card-index)*16px)] sm:top-[calc(70px+var(--card-index)*22px)] md:top-[calc(76px+var(--card-index)*26px)] transition-all duration-300 ${
+                index === experiences.length - 1 ? 'mb-0' : 'mb-14 sm:mb-20 md:mb-24'
               }`}
             >
-              <div className="relative overflow-hidden rounded-2xl bg-zinc-950 border border-white/10 shadow-[0_-10px_30px_rgba(0,0,0,0.6)] md:shadow-[0_-15px_40px_rgba(0,0,0,0.8)] transition-all duration-500 hover:border-cyan-500/60 group">
+              <div className="relative overflow-hidden rounded-2xl bg-[#FFFDFB] border border-pink-200/80 shadow-[0_-10px_28px_rgba(219,154,154,0.16)] md:shadow-[0_-14px_38px_rgba(148,163,184,0.18)] transition-all duration-500 hover:border-sky-300 group">
                 
                 {/* Header */}
-                <div className="bg-zinc-900 border-b border-white/5 px-4 sm:px-6 md:px-10 py-3 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
-                  <div className="flex items-center gap-2 sm:gap-3">
-                    <span className="text-xs sm:text-sm font-bold tracking-wider sm:tracking-widest uppercase text-cyan-400">
+                <div className="bg-gradient-to-r from-[#FDF2F8] via-[#FFF4EE] to-[#EFF8FF] border-b border-pink-200/60 px-4 sm:px-6 md:px-10 py-3 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+                  <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                    <span className="text-xs sm:text-sm font-bold tracking-wider sm:tracking-widest uppercase text-sky-700 truncate">
                       {exp.id} // {exp.company.toUpperCase()}
                     </span>
-                    <div className="hidden sm:block w-4 h-[1px] bg-cyan-500/40"></div>
-                    <span className="hidden sm:inline text-[11px] tracking-wider uppercase text-zinc-400">
+                    <div className="hidden lg:block w-4 h-[1px] bg-pink-300 shrink-0"></div>
+                    <span className="hidden lg:inline text-[11px] tracking-wider uppercase text-slate-500 truncate">
                       {exp.role}
                     </span>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.2em] uppercase text-cyan-400 px-2 sm:px-2.5 py-0.5 border border-cyan-500/30 bg-[#0a0b0e] rounded-full">
+                  <div className="flex items-center gap-2 shrink-0">
+                    <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.2em] uppercase text-rose-700 px-2 sm:px-2.5 py-0.5 border border-pink-200 bg-white/80 rounded-full">
                       {exp.type}
                     </span>
-                    <span className="hidden md:inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase text-white bg-cyan-500/10 border border-cyan-500/20 px-2.5 py-0.5 rounded-full">
-                      <Briefcase className="w-2.5 h-2.5 text-cyan-400" />
+                    <span className="hidden md:inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase text-sky-800 bg-sky-100/80 border border-sky-200 px-2.5 py-0.5 rounded-full">
+                      <Briefcase className="w-2.5 h-2.5 text-sky-600" />
                       Role
                     </span>
                   </div>
                 </div>
 
                 {/* Body */}
-                <div className="p-4 sm:p-6 md:p-10">
+                <div className="p-4 sm:p-6 md:p-8 lg:p-10">
                   <div className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-4 mb-4 sm:mb-6">
                     <div>
-                      <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white tracking-tight mb-1 sm:mb-2">
+                      <h3 className="text-lg sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight mb-1 sm:mb-2">
                         {exp.role}
                       </h3>
                       <div className="flex items-center gap-2">
-                        <span className="text-base sm:text-lg font-medium text-cyan-400">
+                        <span className="text-sm sm:text-base md:text-lg font-semibold text-sky-700">
                           {exp.company}
                         </span>
                       </div>
                     </div>
                     
-                    <div className="flex flex-row md:flex-col items-center md:items-end flex-wrap gap-3 md:gap-2 text-xs text-zinc-400">
+                    <div className="flex flex-row md:flex-col items-center md:items-end flex-wrap gap-3 md:gap-2 text-xs text-slate-600">
                       <div className="flex items-center gap-1.5 sm:gap-2">
-                        <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-500 shrink-0" />
+                        <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-pink-500 shrink-0" />
                         <span>{exp.date}</span>
                       </div>
                       <div className="flex items-center gap-1.5 sm:gap-2">
-                        <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-500 shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-sky-500 shrink-0" />
                         <span>{exp.location}</span>
                       </div>
                     </div>
                   </div>
 
-                  <div className="w-full h-[1px] bg-gradient-to-r from-cyan-500/40 via-white/10 to-transparent mb-4 sm:mb-6"></div>
+                  <div className="w-full h-[1px] bg-gradient-to-r from-pink-300/70 via-[#F4C2A6]/60 to-sky-300/40 mb-4 sm:mb-6"></div>
 
                   <ul className="space-y-2.5 sm:space-y-3 mb-6 sm:mb-8">
                     {exp.description.map((item, i) => (
-                      <li key={i} className="flex items-start gap-2.5 sm:gap-3 text-xs sm:text-sm md:text-base text-zinc-300 leading-relaxed">
-                        <span className="text-cyan-500 text-base sm:text-lg leading-none mt-0.5">•</span>
+                      <li key={i} className="flex items-start gap-2.5 sm:gap-3 text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
+                        <span className="text-pink-500 text-base sm:text-lg leading-none mt-0.5">•</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -285,9 +255,9 @@ export default function ExperienceSection() {
                             label: exp.proofLabel || `${exp.company} — ${exp.role}`,
                           })
                         }
-                        className="group/proof flex items-center gap-3 sm:gap-4 w-full sm:w-auto text-left bg-zinc-900/70 hover:bg-zinc-900 border border-white/10 hover:border-cyan-500/50 rounded-xl p-2.5 sm:p-3 transition-all"
+                        className="group/proof flex items-center gap-3 sm:gap-4 w-full sm:w-auto text-left bg-[#FFF5F0] hover:bg-sky-50/70 border border-pink-200 hover:border-sky-300 rounded-xl p-2.5 sm:p-3 transition-all"
                       >
-                        <div className="relative w-16 h-12 sm:w-20 sm:h-14 rounded-lg overflow-hidden border border-white/10 bg-black shrink-0">
+                        <div className="relative w-16 h-12 sm:w-20 sm:h-14 rounded-lg overflow-hidden border border-pink-200 bg-white shrink-0">
                           <img
                             src={exp.proofImage}
                             alt={exp.proofLabel || exp.company}
@@ -296,11 +266,11 @@ export default function ExperienceSection() {
                           />
                         </div>
                         <div className="flex flex-col min-w-0">
-                          <span className="text-xs sm:text-sm font-semibold text-white group-hover/proof:text-cyan-400 transition-colors truncate">
+                          <span className="text-xs sm:text-sm font-semibold text-slate-900 group-hover/proof:text-sky-700 transition-colors truncate">
                             {exp.proofLabel || "View Official Selection / Certificate"}
                           </span>
-                          <span className="text-[11px] text-zinc-400 flex items-center gap-1 mt-0.5">
-                            <Maximize2 className="w-3 h-3 text-cyan-400" />
+                          <span className="text-[11px] text-slate-500 flex items-center gap-1 mt-0.5">
+                            <Maximize2 className="w-3 h-3 text-sky-600" />
                             Click to view screenshot / certificate
                           </span>
                         </div>
@@ -312,7 +282,7 @@ export default function ExperienceSection() {
                     {exp.skills.map((skill, i) => (
                       <span 
                         key={i}
-                        className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-zinc-400 bg-[#0a0b0e] border border-white/10 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-md group-hover:border-cyan-500/30 group-hover:text-white transition-all shadow-sm"
+                        className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-slate-700 bg-[#FFF5F0] border border-pink-200/80 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-md group-hover:border-sky-300 group-hover:bg-sky-50/80 transition-all shadow-sm"
                       >
                         {skill}
                       </span>
@@ -327,27 +297,27 @@ export default function ExperienceSection() {
 
       {selectedProof && (
         <div
-          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setSelectedProof(null)}
         >
           <div
-            className="relative max-w-3xl w-full bg-zinc-950 border border-white/15 rounded-2xl p-3 sm:p-4 shadow-2xl"
+            className="relative max-w-3xl w-full bg-[#FFFDFB] border border-pink-200 rounded-2xl p-3 sm:p-4 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-4 mb-3 px-1">
-              <p className="text-xs sm:text-sm font-semibold text-cyan-400 truncate">
+              <p className="text-xs sm:text-sm font-semibold text-sky-700 truncate">
                 {selectedProof.label}
               </p>
               <button
                 type="button"
                 onClick={() => setSelectedProof(null)}
-                className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                className="p-1.5 rounded-full bg-pink-100 hover:bg-pink-200 text-slate-800 transition-colors"
                 aria-label="Close preview"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="w-full max-h-[75vh] overflow-auto rounded-xl bg-black flex justify-center">
+            <div className="w-full max-h-[75vh] overflow-auto rounded-xl bg-slate-50 flex justify-center">
               <img
                 src={selectedProof.src}
                 alt={selectedProof.label}
@@ -358,7 +328,7 @@ export default function ExperienceSection() {
         </div>
       )}
 
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-black text-white/[0.02] pointer-events-none select-none tracking-tighter">
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-black text-pink-300/15 pointer-events-none select-none tracking-tighter">
         EXPERIENCE
       </div>
     </section>
