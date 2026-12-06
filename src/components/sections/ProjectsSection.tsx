@@ -11,9 +11,9 @@ export default function ProjectsSection() {
   const projects = [
     {
       title: "UnifyTalk — Accessibility Communication Platform",
-      badge: "🏆 1st Prize, AIdeastorm '26 | 🥈 2nd Prize (1st Runner Up), LUMINIX'26",
+      badge: "🏆 1st Prize, AIdeastorm '26 | 🥈 2nd Prize, LUMINIX'26 | 🌐 Top 100, HACKHAZARDS '26",
       tech: ["Web Technologies", "MediaPipe", "Web Speech API", "TTS/STT", "Braille Output", "System Design"],
-      description: "Unified real-time communication platform with Medical Mode and Accessibility Mode integrating sign language detection (MediaPipe), pictogram AAC board, and TTS/STT. Secured 1st Prize at AIdeastorm 2026 and 1st Runner Up (2nd Prize) at LUMINIX'26 National Hackathon with Team Pixel Pirates.",
+      description: "Unified real-time communication platform with Medical Mode and Accessibility Mode integrating sign language detection (MediaPipe), pictogram AAC board, and TTS/STT. Secured 1st Prize at AIdeastorm 2026, 1st Runner Up (2nd Prize) at LUMINIX'26 National Hackathon with Team Pixel Pirates, and Top 100 Global Project at HACKHAZARDS '26 (Top 1% of 31,000+ builders).",
       github: "https://github.com/Ansika-Singh/UnifyTalk",
       live: "https://unify-talk.vercel.app"
     },
@@ -48,6 +48,14 @@ export default function ProjectsSection() {
       description: "Awarded Best UI/UX (out of 32 teams) at Build The AI For YOU 2026 with Team Saturn Rings. Offline-first AI platform unifying skin analysis, dental analysis, and skincare recommendations for rural India with on-device inference, Fitzpatrick V/VI bias calibration to eliminate fair-skin diagnostic bias, dynamic tone-matched skincare engine, and severity escalation system.",
       github: "https://github.com/Ansika-Singh/Luma",
       live: "https://luma-clinical.vercel.app"
+    },
+    {
+      title: "ResearchPilot — Autonomous Research & Decision Agent",
+      badge: "🏆 Top 10, TechVruk AI Agentic System Hackathon",
+      tech: ["Next.js", "TypeScript", "Agentic AI", "Stateful Loop", "Web Search", "Verification"],
+      description: "Ranked among the Top 10 teams at the TechVruk AI Agentic System Hackathon (leading directly to the TechVruk internship). A transparent research-and-decision agent executing a bounded stateful loop—Planner → Tool → Observation → Decision → Conditional Re-plan → Verification → Final Report—with live event streaming and replayable traces.",
+      github: "https://github.com/Ansika-Singh/ResearchPilot",
+      live: "https://researchpilot-blond.vercel.app"
     },
     {
       title: "Nexus — Semantic People Discovery Platform",

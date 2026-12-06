@@ -43,7 +43,7 @@ export default function ExperienceSection() {
       date: "Oct 2026 – Present",
       location: "Remote",
       description: [
-        "Earned this internship by participating in a hackathon, finishing among the Top 10 teams, and being directly contacted by TechVruk.",
+        "Earned this internship by submitting ResearchPilot in the TechVruk AI Agentic System Hackathon, finishing among the Top 10 teams, and being directly contacted by TechVruk.",
         "Awarded the Top Performer Certificate of Achievement in the AI Agentic System Challenge for exceptional creativity, high-quality content, and consistent contribution.",
         "Building AI agentic workflows, technical research, and community-driven engineering solutions."
       ],
@@ -183,7 +183,7 @@ export default function ExperienceSection() {
   ];
 
   return (
-    <section id="experience" className="w-full relative mt-12 sm:mt-20 mb-12 sm:mb-20 overflow-hidden selection:bg-cyan-500/30">
+    <section id="experience" className="w-full relative mt-12 sm:mt-20 mb-12 sm:mb-20 overflow-x-clip selection:bg-cyan-500/30">
       <div className="mb-12 sm:mb-20 md:mb-24 flex flex-col items-center text-center px-2">
         <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight mb-4">
           Professional Trajectory
@@ -199,19 +199,19 @@ export default function ExperienceSection() {
 
       <div className="max-w-4xl mx-auto relative pb-8 sm:pb-16 md:pb-28">
         {experiences.map((exp, index) => {
-          // Dynamic calculation for desktop sticky stacking
-          const topPosition = 80 + index * 38;
+          // Dynamic calculation for sticky flashcard stacking
+          const topPosition = 76 + index * 26;
           const zIndex = 10 + index;
           
           return (
             <div 
               key={exp.id}
               style={{
+                top: `${topPosition}px`,
                 zIndex,
-                ['--sticky-top' as string]: `${topPosition}px`
               }}
-              className={`relative md:sticky md:[top:var(--sticky-top)] transition-all duration-300 ${
-                index === experiences.length - 1 ? 'mb-0' : 'mb-6 sm:mb-10 md:mb-28'
+              className={`sticky transition-all duration-300 ${
+                index === experiences.length - 1 ? 'mb-0' : 'mb-16 sm:mb-24 md:mb-28'
               }`}
             >
               <div className="relative overflow-hidden rounded-2xl bg-zinc-950 border border-white/10 shadow-[0_-10px_30px_rgba(0,0,0,0.6)] md:shadow-[0_-15px_40px_rgba(0,0,0,0.8)] transition-all duration-500 hover:border-cyan-500/60 group">
