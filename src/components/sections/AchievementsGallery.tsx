@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { SectionHeading } from "@/components/ui/DemonSlayerMotifs";
 
 export default function AchievementsGallery() {
   const certificates = [
@@ -30,20 +31,17 @@ export default function AchievementsGallery() {
   }, [certificates.length]);
 
   return (
-    <section id="achievements" className="w-full relative mt-8 sm:mt-16 mb-8 sm:mb-16">
-      <div className="mb-8 sm:mb-12">
-        <h3 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mb-2 sm:mb-4 flex items-center gap-3">
-          <span className="w-8 sm:w-12 h-[2px] bg-gradient-to-r from-pink-400 via-[#F4C2A6] to-sky-400"></span>
-          Certifications
-        </h3>
-        <p className="text-slate-500 text-xs sm:text-sm tracking-widest uppercase mb-6 sm:mb-10">Verified professional milestones</p>
+    <section id="achievements" className="w-full relative">
+      <div className="mb-6 sm:mb-8">
+        <SectionHeading eyebrow="Milestones" title="Certifications" />
+        <p className="text-[#6B4F55] text-xs sm:text-sm tracking-widest uppercase -mt-4 sm:-mt-6">Verified professional milestones</p>
       </div>
 
-      <div className="relative w-full h-[270px] sm:h-[380px] md:h-[440px] lg:h-[500px] flex justify-center items-center bg-[#FFFBF8]/80 border border-pink-200/80 rounded-2xl p-2 sm:p-4 md:p-8 overflow-hidden shadow-[0_10px_30px_rgba(219,154,154,0.12)]">
+      <div className="relative w-full h-[270px] sm:h-[380px] md:h-[440px] lg:h-[500px] flex justify-center items-center bg-[#FFFBF5] border border-[#D8B4A0] rounded-2xl p-2 sm:p-4 md:p-8 overflow-hidden shadow-[0_10px_30px_rgba(120,70,60,0.1)]">
         {/* Navigation Arrows */}
         <button 
           onClick={prevSlide}
-          className="absolute left-2 sm:left-4 z-40 p-2 sm:p-2.5 rounded-full bg-white/90 hover:bg-pink-50 border border-pink-200 text-slate-800 backdrop-blur-md transition-all shadow-md active:scale-95"
+          className="absolute left-2 sm:left-4 z-40 p-2 sm:p-2.5 rounded-full bg-[#1A0B11]/90 hover:bg-[#9F1239] border border-[#C83E59]/50 text-[#FFFBF5] backdrop-blur-md transition-all shadow-md active:scale-95"
           aria-label="Previous Certificate"
         >
           <ChevronLeft size={20} />
@@ -51,7 +49,7 @@ export default function AchievementsGallery() {
 
         <button 
           onClick={nextSlide}
-          className="absolute right-2 sm:right-4 z-40 p-2 sm:p-2.5 rounded-full bg-white/90 hover:bg-sky-50 border border-sky-200 text-slate-800 backdrop-blur-md transition-all shadow-md active:scale-95"
+          className="absolute right-2 sm:right-4 z-40 p-2 sm:p-2.5 rounded-full bg-[#1A0B11]/90 hover:bg-[#9F1239] border border-[#C83E59]/50 text-[#FFFBF5] backdrop-blur-md transition-all shadow-md active:scale-95"
           aria-label="Next Certificate"
         >
           <ChevronRight size={20} />
@@ -113,7 +111,7 @@ export default function AchievementsGallery() {
                   opacity 
                 }}
                 transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute w-[84%] sm:w-[68%] md:w-[54%] lg:w-[48%] aspect-[1.4/1] md:aspect-video rounded-xl overflow-hidden border border-pink-200 shadow-[0_15px_35px_rgba(148,163,184,0.22)] bg-white flex justify-center items-center"
+                className="absolute w-[84%] sm:w-[68%] md:w-[54%] lg:w-[48%] aspect-[1.4/1] md:aspect-video rounded-xl overflow-hidden border border-[#C83E59]/40 shadow-[0_16px_38px_rgba(30,18,22,0.18)] bg-[#1A0B11] flex justify-center items-center"
               >
                 <img
                   src={cert.src}
@@ -124,7 +122,7 @@ export default function AchievementsGallery() {
                 <div 
                   className={`absolute bottom-2 sm:bottom-4 left-2 sm:left-4 transition-opacity duration-500 ${offset === 0 ? "opacity-100 delay-200" : "opacity-0"}`}
                 >
-                  <span className="text-[9px] sm:text-xs font-bold tracking-wider sm:tracking-widest uppercase text-slate-800 bg-[#FFF8F5]/95 px-2.5 py-1 sm:px-4 sm:py-2 border border-pink-200 rounded-md backdrop-blur-md shadow-md line-clamp-1">
+                  <span className="text-[9px] sm:text-xs font-bold tracking-wider sm:tracking-widest uppercase text-[#FFFBF5] bg-[#1A0B11]/90 px-2.5 py-1 sm:px-4 sm:py-2 border border-[#C83E59]/60 rounded-md backdrop-blur-md shadow-md line-clamp-1">
                     {cert.title}
                   </span>
                 </div>
@@ -140,7 +138,7 @@ export default function AchievementsGallery() {
               key={i}
               onClick={() => setCurrentIndex(i)}
               className={`h-1.5 rounded-full transition-all ${
-                i === currentIndex ? "w-6 bg-pink-400" : "w-1.5 bg-slate-300"
+                i === currentIndex ? "w-6 bg-[#9F1239]" : "w-1.5 bg-[#D8B4A0]"
               }`}
               aria-label={`Go to slide ${i + 1}`}
             />

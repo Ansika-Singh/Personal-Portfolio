@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import { Briefcase, Calendar, MapPin, X, Maximize2 } from "lucide-react";
+import { SakuraIcon } from "@/components/ui/DemonSlayerMotifs";
 
 interface ExperienceItem {
   id: string;
@@ -155,17 +156,23 @@ export default function ExperienceSection() {
   ];
 
   return (
-    <section id="experience" className="w-full relative mt-8 sm:mt-16 mb-8 sm:mb-16 overflow-x-clip selection:bg-pink-200/70">
+    <section id="experience" className="w-full relative mt-4 sm:mt-8 mb-4 sm:mb-8 overflow-x-clip selection:bg-[#E11D48]/30">
       <div className="mb-10 sm:mb-16 md:mb-20 flex flex-col items-center text-center px-2">
-        <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 tracking-tight mb-4">
+        <div className="flex items-center gap-2 mb-2">
+          <SakuraIcon className="w-4 h-4 text-[#F48FB1]" />
+          <span className="text-[11px] sm:text-xs font-bold tracking-[0.25em] uppercase text-[#E6B88A]">
+            My Journey
+          </span>
+        </div>
+        <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-black text-[#FFFBF5] tracking-tight mb-4">
           Professional Trajectory
         </h2>
         <div className="flex items-center gap-4">
-          <div className="h-[1.5px] w-8 sm:w-12 bg-pink-400"></div>
-          <p className="text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3rem] uppercase text-sky-700 font-bold">
+          <div className="h-[1.5px] w-8 sm:w-12 bg-[#E11D48]"></div>
+          <p className="text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3rem] uppercase text-[#F48FB1] font-bold">
             Experience &amp; Impact
           </p>
-          <div className="h-[1.5px] w-8 sm:w-12 bg-sky-400"></div>
+          <div className="h-[1.5px] w-8 sm:w-12 bg-[#E6B88A]"></div>
         </div>
       </div>
 
@@ -184,25 +191,25 @@ export default function ExperienceSection() {
                 index === experiences.length - 1 ? 'mb-0' : 'mb-14 sm:mb-20 md:mb-24'
               }`}
             >
-              <div className="relative overflow-hidden rounded-2xl bg-[#FFFDFB] border border-pink-200/80 shadow-[0_-10px_28px_rgba(219,154,154,0.16)] md:shadow-[0_-14px_38px_rgba(148,163,184,0.18)] transition-all duration-500 hover:border-sky-300 group">
+              <div className="relative overflow-hidden rounded-2xl bg-[#1A0B11] border border-[#C83E59]/40 shadow-[0_-10px_28px_rgba(0,0,0,0.65)] md:shadow-[0_-16px_42px_rgba(0,0,0,0.75)] transition-all duration-500 hover:border-[#F48FB1]/70 group">
                 
                 {/* Header */}
-                <div className="bg-gradient-to-r from-[#FDF2F8] via-[#FFF4EE] to-[#EFF8FF] border-b border-pink-200/60 px-4 sm:px-6 md:px-10 py-3 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+                <div className="bg-gradient-to-r from-[#2D101B] via-[#220C14] to-[#17090E] border-b border-[#C83E59]/30 px-4 sm:px-6 md:px-10 py-3 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
                   <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-                    <span className="text-xs sm:text-sm font-bold tracking-wider sm:tracking-widest uppercase text-sky-700 truncate">
+                    <span className="text-xs sm:text-sm font-bold tracking-wider sm:tracking-widest uppercase text-[#F48FB1] truncate">
                       {exp.id} // {exp.company.toUpperCase()}
                     </span>
-                    <div className="hidden lg:block w-4 h-[1px] bg-pink-300 shrink-0"></div>
-                    <span className="hidden lg:inline text-[11px] tracking-wider uppercase text-slate-500 truncate">
+                    <div className="hidden lg:block w-4 h-[1px] bg-[#E6B88A]/50 shrink-0"></div>
+                    <span className="hidden lg:inline text-[11px] tracking-wider uppercase text-[#EADBC8]/75 truncate">
                       {exp.role}
                     </span>
                   </div>
                   <div className="flex items-center gap-2 shrink-0">
-                    <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.2em] uppercase text-rose-700 px-2 sm:px-2.5 py-0.5 border border-pink-200 bg-white/80 rounded-full">
+                    <span className="text-[9px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.2em] uppercase text-[#FBCFE8] px-2 sm:px-2.5 py-0.5 border border-[#C83E59]/45 bg-[#12070B] rounded-full">
                       {exp.type}
                     </span>
-                    <span className="hidden md:inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase text-sky-800 bg-sky-100/80 border border-sky-200 px-2.5 py-0.5 rounded-full">
-                      <Briefcase className="w-2.5 h-2.5 text-sky-600" />
+                    <span className="hidden md:inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase text-[#E6B88A] bg-[#E11D48]/15 border border-[#E6B88A]/30 px-2.5 py-0.5 rounded-full">
+                      <Briefcase className="w-2.5 h-2.5 text-[#F48FB1]" />
                       Role
                     </span>
                   </div>
@@ -212,34 +219,34 @@ export default function ExperienceSection() {
                 <div className="p-4 sm:p-6 md:p-8 lg:p-10">
                   <div className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-4 mb-4 sm:mb-6">
                     <div>
-                      <h3 className="text-lg sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight mb-1 sm:mb-2">
+                      <h3 className="font-serif text-lg sm:text-2xl md:text-3xl font-bold text-[#FFFBF5] tracking-tight mb-1 sm:mb-2">
                         {exp.role}
                       </h3>
                       <div className="flex items-center gap-2">
-                        <span className="text-sm sm:text-base md:text-lg font-semibold text-sky-700">
+                        <span className="text-sm sm:text-base md:text-lg font-semibold text-[#F48FB1]">
                           {exp.company}
                         </span>
                       </div>
                     </div>
                     
-                    <div className="flex flex-row md:flex-col items-center md:items-end flex-wrap gap-3 md:gap-2 text-xs text-slate-600">
+                    <div className="flex flex-row md:flex-col items-center md:items-end flex-wrap gap-3 md:gap-2 text-xs text-[#EADBC8]/80">
                       <div className="flex items-center gap-1.5 sm:gap-2">
-                        <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-pink-500 shrink-0" />
+                        <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#E11D48] shrink-0" />
                         <span>{exp.date}</span>
                       </div>
                       <div className="flex items-center gap-1.5 sm:gap-2">
-                        <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-sky-500 shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#E6B88A] shrink-0" />
                         <span>{exp.location}</span>
                       </div>
                     </div>
                   </div>
 
-                  <div className="w-full h-[1px] bg-gradient-to-r from-pink-300/70 via-[#F4C2A6]/60 to-sky-300/40 mb-4 sm:mb-6"></div>
+                  <div className="w-full h-[1px] bg-gradient-to-r from-[#E11D48]/60 via-[#E6B88A]/40 to-transparent mb-4 sm:mb-6"></div>
 
                   <ul className="space-y-2.5 sm:space-y-3 mb-6 sm:mb-8">
                     {exp.description.map((item, i) => (
-                      <li key={i} className="flex items-start gap-2.5 sm:gap-3 text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
-                        <span className="text-pink-500 text-base sm:text-lg leading-none mt-0.5">•</span>
+                      <li key={i} className="flex items-start gap-2.5 sm:gap-3 text-xs sm:text-sm md:text-base text-[#F5E6DC]/90 leading-relaxed">
+                        <span className="text-[#F48FB1] text-base sm:text-lg leading-none mt-0.5">•</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -255,9 +262,9 @@ export default function ExperienceSection() {
                             label: exp.proofLabel || `${exp.company} — ${exp.role}`,
                           })
                         }
-                        className="group/proof flex items-center gap-3 sm:gap-4 w-full sm:w-auto text-left bg-[#FFF5F0] hover:bg-sky-50/70 border border-pink-200 hover:border-sky-300 rounded-xl p-2.5 sm:p-3 transition-all"
+                        className="group/proof flex items-center gap-3 sm:gap-4 w-full sm:w-auto text-left bg-[#281019] hover:bg-[#341420] border border-[#C83E59]/45 hover:border-[#E6B88A]/70 rounded-xl p-2.5 sm:p-3 transition-all"
                       >
-                        <div className="relative w-16 h-12 sm:w-20 sm:h-14 rounded-lg overflow-hidden border border-pink-200 bg-white shrink-0">
+                        <div className="relative w-16 h-12 sm:w-20 sm:h-14 rounded-lg overflow-hidden border border-[#E6B88A]/40 bg-black shrink-0">
                           <img
                             src={exp.proofImage}
                             alt={exp.proofLabel || exp.company}
@@ -266,11 +273,11 @@ export default function ExperienceSection() {
                           />
                         </div>
                         <div className="flex flex-col min-w-0">
-                          <span className="text-xs sm:text-sm font-semibold text-slate-900 group-hover/proof:text-sky-700 transition-colors truncate">
+                          <span className="text-xs sm:text-sm font-semibold text-[#FFFBF5] group-hover/proof:text-[#F48FB1] transition-colors truncate">
                             {exp.proofLabel || "View Official Selection / Certificate"}
                           </span>
-                          <span className="text-[11px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <Maximize2 className="w-3 h-3 text-sky-600" />
+                          <span className="text-[11px] text-[#EADBC8]/75 flex items-center gap-1 mt-0.5">
+                            <Maximize2 className="w-3 h-3 text-[#E6B88A]" />
                             Click to view screenshot / certificate
                           </span>
                         </div>
@@ -282,7 +289,7 @@ export default function ExperienceSection() {
                     {exp.skills.map((skill, i) => (
                       <span 
                         key={i}
-                        className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-slate-700 bg-[#FFF5F0] border border-pink-200/80 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-md group-hover:border-sky-300 group-hover:bg-sky-50/80 transition-all shadow-sm"
+                        className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-[#EADBC8] bg-[#12070B] border border-[#C83E59]/35 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-md group-hover:border-[#E6B88A]/50 group-hover:text-[#FFFBF5] transition-all shadow-sm"
                       >
                         {skill}
                       </span>
@@ -297,27 +304,27 @@ export default function ExperienceSection() {
 
       {selectedProof && (
         <div
-          className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-[#0D0508]/85 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setSelectedProof(null)}
         >
           <div
-            className="relative max-w-3xl w-full bg-[#FFFDFB] border border-pink-200 rounded-2xl p-3 sm:p-4 shadow-2xl"
+            className="relative max-w-3xl w-full bg-[#1A0B11] border border-[#C83E59]/50 rounded-2xl p-3 sm:p-4 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between gap-4 mb-3 px-1">
-              <p className="text-xs sm:text-sm font-semibold text-sky-700 truncate">
+              <p className="text-xs sm:text-sm font-semibold text-[#F48FB1] truncate">
                 {selectedProof.label}
               </p>
               <button
                 type="button"
                 onClick={() => setSelectedProof(null)}
-                className="p-1.5 rounded-full bg-pink-100 hover:bg-pink-200 text-slate-800 transition-colors"
+                className="p-1.5 rounded-full bg-[#2D101B] hover:bg-[#9F1239] text-[#FFFBF5] transition-colors"
                 aria-label="Close preview"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <div className="w-full max-h-[75vh] overflow-auto rounded-xl bg-slate-50 flex justify-center">
+            <div className="w-full max-h-[75vh] overflow-auto rounded-xl bg-black flex justify-center">
               <img
                 src={selectedProof.src}
                 alt={selectedProof.label}
@@ -328,7 +335,7 @@ export default function ExperienceSection() {
         </div>
       )}
 
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-black text-pink-300/15 pointer-events-none select-none tracking-tighter">
+      <div className="font-serif absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-black text-[#E11D48]/[0.04] pointer-events-none select-none tracking-tighter">
         EXPERIENCE
       </div>
     </section>

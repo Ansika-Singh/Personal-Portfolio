@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-void-black: #FFF7F2;
-  --color-void-dark: #FCEEF4;
-  --color-electric-cyan: #38BDF8;
-  --color-neon-pink: #F472B6;
-  --color-award-gold: #F59E0B;
+  --color-void-black: #140A0E;
+  --color-void-dark: #230E16;
+  --color-electric-cyan: #E11D48;
+  --color-neon-pink: #F48FB1;
+  --color-award-gold: #E6B88A;
 }
 
 :root {
-  --background: #FFF7F2;
-  --foreground: #1E2433;
+  --background: #140A0E;
+  --foreground: #F8EDE3;
 }
 
 html {
@@ -20,18 +20,22 @@ html {
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
   overflow-x: clip;
+}
+
+.font-serif {
+  font-family: var(--font-serif), Georgia, serif;
 }
 
 /* Ambient light orbs */
 .bg-ambient {
-  background: radial-gradient(circle at 50% 50%, rgba(244, 114, 182, 0.22) 0%, rgba(125, 211, 252, 0.22) 45%, transparent 70%);
+  background: radial-gradient(circle at 50% 50%, rgba(225, 29, 72, 0.25) 0%, rgba(230, 184, 138, 0.16) 45%, transparent 70%);
 }
 
 .glass-panel {
-  background: rgba(255, 251, 248, 0.8);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border: 1px solid rgba(244, 180, 198, 0.45);
+  background: rgba(255, 251, 245, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(190, 43, 70, 0.22);
 }
