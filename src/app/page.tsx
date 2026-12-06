@@ -15,7 +15,13 @@ import AchievementsGallery from "@/components/sections/AchievementsGallery";
 import PersonalGallerySection from "@/components/sections/PersonalGallerySection";
 import ContactSection from "@/components/sections/ContactSection";
 import IntroAnimation from "@/components/ui/IntroAnimation";
-import { BrushDivider, SeigaihaPattern, SeigaihaWaveDivider } from "@/components/ui/DemonSlayerMotifs";
+import {
+  BrushDivider,
+  CrimsonNightBackdrop,
+  HeroAmbientEffects,
+  SeigaihaWaveDivider,
+  WashiSectionBackdrop,
+} from "@/components/ui/DemonSlayerMotifs";
 
 export default function Home() {
   const [introFinished, setIntroFinished] = useState(false);
@@ -64,6 +70,9 @@ export default function Home() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B0407]/55 via-transparent via-20% to-[#0B0407]/25" />
           </div>
 
+          {/* Subtle Hero Ambient Sakura Petals & Breathing Moon Glow */}
+          <HeroAmbientEffects />
+
           <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
             <HeroSection />
           </div>
@@ -72,19 +81,19 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Band 2: About Me — Crisp Warm Washi Parchment */}
-        <div className="relative w-full bg-[#F6EDE2] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
-          <SeigaihaPattern id="about-seigaiha" opacity={0.07} />
+        {/* Band 2: About Me — Rich Demon Slayer Washi Parchment with Kumo Clouds & Sakura */}
+        <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F3E4D3] to-[#F7ECDE] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
+          <WashiSectionBackdrop id="about" />
           <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
             <AboutSection />
           </div>
         </div>
 
-        {/* Band 3: Technical Skills — Dark Crimson & Seigaiha Night */}
-        <div className="relative w-full bg-[#140A0E] text-[#F8EDE3] overflow-x-clip">
+        {/* Band 3: Technical Skills — Dark Crimson, Seigaiha & Ichimatsu Night */}
+        <div className="relative w-full bg-gradient-to-b from-[#13070B] via-[#260C15] to-[#13070B] text-[#F8EDE3] overflow-x-clip">
           <BrushDivider toDark={true} />
           <div className="relative w-full py-12 sm:py-16 lg:py-20">
-            <SeigaihaPattern id="skills-seigaiha" opacity={0.14} />
+            <CrimsonNightBackdrop id="skills-seigaiha" />
             <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
               <SkillsSection />
             </div>
@@ -92,20 +101,31 @@ export default function Home() {
           <BrushDivider toDark={false} />
         </div>
 
-        {/* Band 4: Featured Projects & Games — Crisp Warm Washi Parchment */}
-        <div className="relative w-full bg-[#F6EDE2] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
-          <SeigaihaPattern id="projects-seigaiha" opacity={0.07} />
+        {/* Band 4: Featured Projects & Games — Rich Demon Slayer Washi Parchment */}
+        <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F2E2D0] to-[#F8EFE2] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
+          <WashiSectionBackdrop id="projects" />
           <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
             <ProjectsSection />
             <GameSection />
           </div>
         </div>
 
-        {/* Band 5: Experience Trajectory — Dark Crimson Night with Sticky Flashcards */}
-        <div className="relative w-full bg-gradient-to-b from-[#140A0E] via-[#240C15] to-[#140A0E] text-[#F8EDE3] overflow-x-clip">
+        {/* Band 5: Experience Trajectory — HD Demon Slayer 滅 Swordsman & Crimson Moon Night with Sticky Flashcards */}
+        <div className="relative w-full bg-gradient-to-b from-[#12070B] via-[#230B14] to-[#12070B] text-[#F8EDE3] overflow-x-clip">
           <BrushDivider toDark={true} />
           <div className="relative w-full py-10 sm:py-14 lg:py-16 overflow-x-clip">
-            <SeigaihaPattern id="exp-seigaiha" opacity={0.12} />
+            <CrimsonNightBackdrop id="exp-seigaiha" />
+            {/* Sticky full-viewport HD Demon Slayer Swordsman Backdrop behind flashcards */}
+            <div className="pointer-events-none sticky top-12 h-[420px] sm:h-[540px] -mb-[420px] sm:-mb-[540px] w-full overflow-hidden opacity-45" aria-hidden="true">
+              <img
+                src="/images/experience-slayer-hd.jpg"
+                alt=""
+                className="w-full h-full object-cover object-right-center"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#12070B]/90 via-[#12070B]/55 to-[#12070B]/30" />
+              <div className="absolute inset-0 bg-gradient-to-b from-[#12070B] via-transparent to-[#12070B]" />
+            </div>
+
             <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 overflow-x-clip">
               <ExperienceSection />
             </div>
@@ -113,9 +133,9 @@ export default function Home() {
           <BrushDivider toDark={false} />
         </div>
 
-        {/* Band 6: Contributions, Honors, Certifications, Personal Gallery — Crisp Washi + Seigaiha Waves */}
-        <div className="relative w-full bg-[#F6EDE2] text-[#1E1216] pt-12 sm:pt-16 lg:pt-20 overflow-x-clip">
-          <SeigaihaPattern id="gallery-seigaiha" opacity={0.07} />
+        {/* Band 6: Contributions, Honors, Certifications, Personal Gallery — Rich Washi + Great Wave + Seigaiha Waves */}
+        <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F2E2D0] to-[#F6ECE0] text-[#1E1216] pt-12 sm:pt-16 lg:pt-20 overflow-x-clip">
+          <WashiSectionBackdrop id="gallery" showGreatWave />
           <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 pb-10 sm:pb-14">
             <GithubContributionsSection />
             <HonorsAwardsSection />
@@ -126,9 +146,9 @@ export default function Home() {
         </div>
 
         {/* Band 7: Contact & Footer — Dark Crimson Night & Corps Seal */}
-        <div className="relative w-full bg-gradient-to-b from-[#17090E] to-[#0D0508] text-[#F8EDE3] overflow-x-clip">
+        <div className="relative w-full bg-gradient-to-b from-[#17090E] via-[#1C0A11] to-[#0D0508] text-[#F8EDE3] overflow-x-clip">
           <div className="relative w-full py-12 sm:py-16 lg:py-20">
-            <SeigaihaPattern id="footer-seigaiha" opacity={0.11} />
+            <CrimsonNightBackdrop id="footer-seigaiha" />
             <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
               <ContactSection />
             </div>

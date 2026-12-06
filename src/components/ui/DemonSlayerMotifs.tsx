@@ -197,3 +197,161 @@ export function CorpsSeal({ className = "w-14 h-14" }: { className?: string }) {
     </div>
   );
 }
+
+const HERO_PETALS = [
+  { left: "14%", top: "4%", dur: "11s", delay: "0s", size: 12 },
+  { left: "34%", top: "2%", dur: "13s", delay: "2.2s", size: 10 },
+  { left: "56%", top: "8%", dur: "10s", delay: "4.1s", size: 13 },
+  { left: "72%", top: "5%", dur: "12s", delay: "1.4s", size: 11 },
+  { left: "88%", top: "10%", dur: "9.5s", delay: "3.3s", size: 14 },
+  { left: "24%", top: "14%", dur: "14s", delay: "5.5s", size: 9 },
+  { left: "64%", top: "12%", dur: "11.5s", delay: "6.4s", size: 11 },
+  { left: "94%", top: "4%", dur: "12.5s", delay: "2.8s", size: 12 },
+];
+
+export function HeroAmbientEffects() {
+  return (
+    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      {/* Gentle breathing glow over the Crimson Full Moon */}
+      <div className="moon-breathe hidden md:block absolute -top-12 right-[6%] w-80 h-80 lg:w-[420px] lg:h-[420px] rounded-full bg-[radial-gradient(circle,rgba(244,143,177,0.36)_0%,rgba(225,29,72,0.18)_45%,transparent_72%)] blur-2xl" />
+
+      {/* Subtle drifting sakura petals */}
+      {HERO_PETALS.map((p, idx) => (
+        <svg
+          key={idx}
+          viewBox="0 0 24 24"
+          className="sakura-petal-drift absolute text-[#F48FB1]"
+          style={
+            {
+              left: p.left,
+              top: p.top,
+              width: `${p.size}px`,
+              height: `${p.size}px`,
+              "--petal-dur": p.dur,
+              "--petal-delay": p.delay,
+            } as React.CSSProperties
+          }
+          fill="currentColor"
+        >
+          <path d="M12 2C16.5 6.2 19 11 16.5 16.5C14.8 20 11.2 21.5 8 19.5C5.2 17.7 5.5 13.5 7.6 9.5C9 6.8 10.6 4.2 12 2Z" />
+        </svg>
+      ))}
+    </div>
+  );
+}
+
+export function WashiSectionBackdrop({
+  id,
+  showGreatWave = false,
+}: {
+  id: string;
+  showGreatWave?: boolean;
+}) {
+  return (
+    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      {/* Subtle Washi Paper Grain + Embossed Seigaiha */}
+      <svg className="absolute inset-0 w-full h-full opacity-[0.11]">
+        <defs>
+          <pattern id={`washi-wave-${id}`} width="64" height="32" patternUnits="userSpaceOnUse">
+            <path
+              d="M0 32 A32 32 0 0 1 64 32 M10 32 A22 22 0 0 1 54 32 M20 32 A12 12 0 0 1 44 32 M-32 16 A32 32 0 0 1 32 16 M32 16 A32 32 0 0 1 96 16"
+              fill="none"
+              stroke="#B88B72"
+              strokeWidth="1"
+            />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill={`url(#washi-wave-${id})`} />
+      </svg>
+
+      {/* Top-Left Japanese Kumo (Cloud) + Sakura Accent */}
+      <svg
+        viewBox="0 0 260 120"
+        className="absolute top-0 left-0 w-44 sm:w-64 opacity-35 text-[#C7A089]"
+        fill="currentColor"
+      >
+        <path d="M0,0 L210,0 C195,22 165,24 142,20 C128,44 95,52 68,42 C48,64 18,62 0,50 Z" />
+        <path
+          d="M12,32 Q55,14 98,32 T176,28"
+          fill="none"
+          stroke="#9F1239"
+          strokeOpacity="0.28"
+          strokeWidth="1.5"
+        />
+      </svg>
+
+      {/* Top-Right Crimson Seigaiha Corner Fan */}
+      <svg viewBox="0 0 220 220" className="absolute -top-6 -right-6 w-40 sm:w-56 opacity-25">
+        <circle cx="220" cy="0" r="175" fill="none" stroke="#9F1239" strokeWidth="2" />
+        <circle cx="220" cy="0" r="145" fill="none" stroke="#BE2B46" strokeWidth="1.5" />
+        <circle cx="220" cy="0" r="115" fill="none" stroke="#C59B6D" strokeWidth="1.5" />
+        <circle cx="220" cy="0" r="85" fill="none" stroke="#9F1239" strokeWidth="1.5" />
+      </svg>
+
+      {/* Corner Sakura Blossoms */}
+      <div className="hidden sm:flex items-center gap-2 absolute top-6 right-8 opacity-65">
+        <SakuraIcon className="w-6 h-6 text-[#C83E59] rotate-12" />
+        <SakuraIcon className="w-4 h-4 text-[#F48FB1] -rotate-12 mt-4" />
+      </div>
+      <div className="hidden sm:flex items-center gap-2 absolute bottom-8 right-10 opacity-50">
+        <SakuraIcon className="w-5 h-5 text-[#9F1239] -rotate-12" />
+        <SakuraIcon className="w-3.5 h-3.5 text-[#D94664] rotate-45 -mt-3" />
+      </div>
+
+      {/* Optional Water-Breathing Great Wave Crest on Bottom-Left */}
+      {showGreatWave && (
+        <svg
+          viewBox="0 0 360 180"
+          className="absolute bottom-0 left-0 w-56 sm:w-80 md:w-96 opacity-35"
+          fill="none"
+        >
+          <path
+            d="M0,180 L0,92 C42,60 88,40 138,52 C172,60 184,84 168,98 C154,110 130,104 124,90 C140,94 148,80 136,72 C104,54 58,86 42,126 C76,102 122,94 166,112 C210,130 258,120 310,148 L360,180 Z"
+            fill="#1E3A5F"
+          />
+          <path
+            d="M12,135 C58,95 112,86 164,108 C214,128 264,124 318,154"
+            stroke="#F8EDE3"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+          <circle cx="152" cy="48" r="3" fill="#1E3A5F" />
+          <circle cx="172" cy="56" r="2.5" fill="#1E3A5F" />
+          <circle cx="186" cy="70" r="2" fill="#9F1239" />
+        </svg>
+      )}
+    </div>
+  );
+}
+
+export function CrimsonNightBackdrop({ id }: { id: string }) {
+  return (
+    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <SeigaihaPattern id={id} opacity={0.18} />
+      {/* Crimson & Gold radial glows */}
+      <div className="absolute -top-20 -left-20 w-80 h-80 rounded-full bg-[radial-gradient(circle,rgba(225,29,72,0.22)_0%,transparent_70%)] blur-2xl" />
+      <div className="absolute -bottom-24 right-0 w-96 h-96 rounded-full bg-[radial-gradient(circle,rgba(230,184,138,0.14)_0%,transparent_70%)] blur-2xl" />
+
+      {/* Crimson-Gold Corner Seigaiha Medallions */}
+      <svg viewBox="0 0 220 220" className="hidden sm:block absolute -top-4 -left-4 w-44 opacity-30">
+        <circle cx="0" cy="0" r="170" fill="none" stroke="#E11D48" strokeWidth="1.5" />
+        <circle cx="0" cy="0" r="135" fill="none" stroke="#E6B88A" strokeWidth="1.2" />
+        <circle cx="0" cy="0" r="100" fill="none" stroke="#F48FB1" strokeWidth="1.2" />
+      </svg>
+      <svg viewBox="0 0 220 220" className="hidden sm:block absolute -bottom-4 -right-4 w-48 opacity-30">
+        <circle cx="220" cy="220" r="170" fill="none" stroke="#E11D48" strokeWidth="1.5" />
+        <circle cx="220" cy="220" r="135" fill="none" stroke="#E6B88A" strokeWidth="1.2" />
+        <circle cx="220" cy="220" r="100" fill="none" stroke="#F48FB1" strokeWidth="1.2" />
+      </svg>
+
+      {/* Subtle Tanjiro Ichimatsu (Emerald & Obsidian) Top Edge Trim */}
+      <div
+        className="absolute top-0 inset-x-0 h-1.5 opacity-45"
+        style={{
+          backgroundImage:
+            "repeating-linear-gradient(90deg, #10B981 0 18px, #0D0508 18px 36px)",
+        }}
+      />
+    </div>
+  );
+}

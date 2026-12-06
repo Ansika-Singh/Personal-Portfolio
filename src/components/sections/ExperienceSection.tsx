@@ -217,8 +217,8 @@ export default function ExperienceSection() {
 
                 {/* Body */}
                 <div className="p-4 sm:p-6 md:p-8 lg:p-10">
-                  <div className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-4 mb-4 sm:mb-6">
-                    <div>
+                  <div className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-6 mb-4 sm:mb-6">
+                    <div className="min-w-0 flex-1">
                       <h3 className="font-serif text-lg sm:text-2xl md:text-3xl font-bold text-[#FFFBF5] tracking-tight mb-1 sm:mb-2">
                         {exp.role}
                       </h3>
@@ -229,12 +229,12 @@ export default function ExperienceSection() {
                       </div>
                     </div>
                     
-                    <div className="flex flex-row md:flex-col items-center md:items-end flex-wrap gap-3 md:gap-2 text-xs text-[#EADBC8]/80">
-                      <div className="flex items-center gap-1.5 sm:gap-2">
+                    <div className="flex flex-col items-start gap-1.5 sm:gap-2 text-xs text-[#EADBC8]/85 shrink-0 md:min-w-[235px]">
+                      <div className="flex items-center gap-2">
                         <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#E11D48] shrink-0" />
-                        <span>{exp.date}</span>
+                        <span className="whitespace-nowrap">{exp.date}</span>
                       </div>
-                      <div className="flex items-center gap-1.5 sm:gap-2">
+                      <div className="flex items-center gap-2">
                         <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#E6B88A] shrink-0" />
                         <span>{exp.location}</span>
                       </div>

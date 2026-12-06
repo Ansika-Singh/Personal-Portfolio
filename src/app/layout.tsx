@@ -18,6 +18,7 @@ export const viewport: Viewport = {
 };
 
 import SmoothScrollProvider from "@/components/ui/SmoothScrollProvider";
+import ButterflyCursor from "@/components/ui/ButterflyCursor";
 
 export default function RootLayout({
   children,
@@ -27,6 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${cinzel.variable}`}>
       <body className={`${inter.className} bg-[#140A0E] text-[#1E1216] antialiased overflow-x-clip`}>
+        <ButterflyCursor />
         <SmoothScrollProvider>
           {children}
         </SmoothScrollProvider>

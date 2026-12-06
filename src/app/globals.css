@@ -39,3 +39,83 @@ body {
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(190, 43, 70, 0.22);
 }
+
+/* Custom Butterfly Cursor (desktop fine-pointer only) */
+@media (pointer: fine) {
+  html.butterfly-cursor-active,
+  html.butterfly-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+@keyframes wingFlutterLeft {
+  0%, 100% { transform: scaleX(1) rotate(0deg); }
+  50% { transform: scaleX(0.58) rotate(5deg); }
+}
+
+@keyframes wingFlutterRight {
+  0%, 100% { transform: scaleX(1) rotate(0deg); }
+  50% { transform: scaleX(0.58) rotate(-5deg); }
+}
+
+.butterfly-wing-left {
+  transform-origin: 19px 20px;
+  animation: wingFlutterLeft 0.34s ease-in-out infinite;
+}
+
+.butterfly-wing-right {
+  transform-origin: 21px 20px;
+  animation: wingFlutterRight 0.34s ease-in-out infinite;
+}
+
+@keyframes sparkleDrift {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.9) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--sparkle-dx, 0px)), calc(-50% + var(--sparkle-dy, -16px))) scale(0.15) rotate(90deg);
+  }
+}
+
+.butterfly-sparkle {
+  animation: sparkleDrift 0.6s ease-out forwards;
+}
+
+/* Subtle Hero ambient sakura petal drift & crimson moon pulse */
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.78;
+  }
+  85% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(-110px, 420px, 0) rotate(220deg);
+    opacity: 0;
+  }
+}
+
+.sakura-petal-drift {
+  animation: petalDrift var(--petal-dur, 11s) linear var(--petal-delay, 0s) infinite;
+}
+
+@keyframes moonBreathe {
+  0%, 100% {
+    opacity: 0.28;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.52;
+    transform: scale(1.04);
+  }
+}
+
+.moon-breathe {
+  animation: moonBreathe 6.5s ease-in-out infinite;
+}
