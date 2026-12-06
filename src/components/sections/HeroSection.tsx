@@ -23,17 +23,17 @@ export default function HeroSection() {
   return (
     <section 
       id="hero"
-      className="relative w-full min-h-[540px] md:min-h-[620px] lg:min-h-[680px] flex flex-col justify-center pt-24 sm:pt-28 lg:pt-32 pb-12 sm:pb-16"
+      className="relative w-full min-h-[520px] md:min-h-[600px] lg:min-h-[660px] flex flex-col justify-center pt-10 sm:pt-14 lg:pt-16 pb-12 sm:pb-16"
     >
       <div className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 lg:gap-10 w-full">
         {/* Left Column: Introduction */}
         <div className="md:col-span-7 lg:col-span-6 flex flex-col items-start text-left z-10">
           {/* Japanese Flourish + Status Badge */}
           <div className="flex flex-col items-start gap-2.5 mb-4 sm:mb-6">
-            <span className="text-[11px] sm:text-xs tracking-[0.35em] text-[#E6B88A]/90 font-medium select-none">
+            <span className="text-[11px] sm:text-xs tracking-[0.35em] text-[#E6B88A]/95 font-medium select-none">
               — 夢を追い続ける —
             </span>
-            <div className="flex items-center gap-2 bg-[#1D0B12]/85 backdrop-blur-lg border border-[#C83E59]/45 px-3.5 sm:px-4 py-1.5 rounded-full max-w-full shadow-[0_0_20px_rgba(225,29,72,0.2)]">
+            <div className="flex items-center gap-2 bg-[#1D0B12]/90 backdrop-blur-lg border border-[#C83E59]/50 px-3.5 sm:px-4 py-1.5 rounded-full max-w-full shadow-[0_0_20px_rgba(225,29,72,0.22)]">
               <span className="relative flex h-2.5 w-2.5 shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F48FB1] opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#E11D48]"></span>
@@ -43,7 +43,7 @@ export default function HeroSection() {
           </div>
 
           {/* Headlines */}
-          <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-[#FFFBF5] tracking-tight leading-[1.05] mb-3 sm:mb-4 drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)]">
+          <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-[#FFFBF5] tracking-tight leading-[1.05] mb-3 sm:mb-4 drop-shadow-[0_6px_24px_rgba(0,0,0,0.8)]">
             Hi, I&apos;m <br className="hidden sm:block" />
             Ansika{" "}
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#E11D48] via-[#F48FB1] to-[#E6B88A]">
@@ -56,7 +56,7 @@ export default function HeroSection() {
           </h2>
 
           {/* Summary */}
-          <p className="text-[#EADBC8]/95 text-sm sm:text-base lg:text-[17px] font-normal leading-relaxed max-w-xl mb-7 sm:mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+          <p className="text-[#F5E6DC] text-sm sm:text-base lg:text-[17px] font-normal leading-relaxed max-w-xl mb-7 sm:mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
             Information Science student at Cambridge Institute of Technology specializing in full-stack MERN development, System Design, DSA, and AI/ML. 5x Hackathon Winner (including 1st Prize at AIdeastorm &apos;26, 2nd Prize at LUMINIX&apos;26, &amp; Best UI/UX for Luma at Build The AI For YOU 2026), Technical Team Lead (Web Dev &amp; DevOps) at GDG on Campus CIT, PW Campus Ambassador, and Open Source Contributor.
           </p>
 
@@ -78,7 +78,7 @@ export default function HeroSection() {
           </div>
 
           {/* Social Dock */}
-          <div className="flex items-center gap-4 sm:gap-5 bg-[#1A0910]/85 backdrop-blur-lg border border-[#C83E59]/40 px-5 py-2.5 sm:py-3 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+          <div className="flex items-center gap-4 sm:gap-5 bg-[#1A0910]/90 backdrop-blur-lg border border-[#C83E59]/45 px-5 py-2.5 sm:py-3 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
             <a href="https://github.com/Ansika-Singh" target="_blank" rel="noopener noreferrer" className="text-[#EADBC8] hover:text-[#FFFBF5] transition-colors p-1" aria-label="GitHub">
               <GithubIcon size={20} />
             </a>
@@ -94,14 +94,14 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Mobile Nezuko + Crimson Moon Card (desktop uses full-bleed right backdrop in page.tsx) */}
+        {/* Mobile Crimson Moon, Pagoda, Torii & Sakura Visual Card */}
         <div className="md:hidden relative w-full rounded-2xl overflow-hidden border border-[#C83E59]/45 shadow-[0_14px_38px_rgba(225,29,72,0.25)]">
           <img
-            src="/images/hero-nezuko.jpg"
-            alt="Demon Slayer inspired crimson moon and sakura scene"
-            className="w-full h-56 sm:h-72 object-cover object-center"
+            src="/images/hero-moon-sky.jpg"
+            alt="Crimson moon, pagoda, torii gate, and sakura night sky"
+            className="w-full h-56 sm:h-72 object-cover object-right-top"
           />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#12070B]/70 via-transparent to-transparent" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#12070B]/55 via-transparent to-transparent" />
         </div>
       </div>
     </section>
