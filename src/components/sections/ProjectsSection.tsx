@@ -46,8 +46,8 @@ export default function ProjectsSection() {
       badge: "🏆 Best UI/UX Winner, Build The AI For YOU 2026 (Team Saturn Rings)",
       tech: ["React", "Vite", "TensorFlow.js (MobileNet)", "Firebase", "PWA"],
       description: "Awarded Best UI/UX (out of 32 teams) at Build The AI For YOU 2026 with Team Saturn Rings. Offline-first AI platform unifying skin analysis, dental analysis, and skincare recommendations for rural India with on-device inference, Fitzpatrick V/VI bias calibration to eliminate fair-skin diagnostic bias, dynamic tone-matched skincare engine, and severity escalation system.",
-      github: null,
-      live: null
+      github: "https://github.com/Ansika-Singh/Luma",
+      live: "https://luma-clinical.vercel.app"
     },
     {
       title: "Nexus — Semantic People Discovery Platform",
