@@ -47,15 +47,42 @@ export default function Home() {
         )}
       </AnimatePresence>
 
-      <div className={`w-full transition-opacity duration-1000 ${introFinished ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
-        <Navbar />
+      {introFinished && <Navbar />}
 
-        {/* Band 1: Hero — Dark Crimson Moon & Sakura Night */}
-        <div className="relative w-full bg-gradient-to-b from-[#11070B] via-[#220B13] to-[#36111D] text-[#F8EDE3] overflow-x-clip">
-          <div className="w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+      <div className={`w-full transition-opacity duration-1000 ${introFinished ? "opacity-100" : "opacity-0 pointer-events-none"}`}>
+        {/* Band 1: Hero — Dark Crimson Moon, Sakura & Nezuko-inspired Character */}
+        <div className="relative w-full bg-[#12070B] text-[#F8EDE3] overflow-x-clip">
+          {/* Desktop / Tablet full-bleed right character + left sakura sky */}
+          <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+            {/* Subtle top-left sakura blossom canopy from crimson-moon sky */}
+            <img
+              src="/images/hero-moon-sky.jpg"
+              alt=""
+              className="hidden md:block absolute top-0 left-0 w-[44%] h-[65%] object-cover object-left-top opacity-35"
+              style={{
+                maskImage: "radial-gradient(ellipse at top left, black 20%, transparent 72%)",
+                WebkitMaskImage: "radial-gradient(ellipse at top left, black 20%, transparent 72%)",
+              }}
+            />
+            {/* Right-side Nezuko-style character & Crimson Moon */}
+            <div className="hidden md:block absolute inset-y-0 right-0 w-[62%] lg:w-[58%]">
+              <img
+                src="/images/hero-nezuko.jpg"
+                alt=""
+                className="w-full h-full object-cover object-center opacity-95"
+              />
+              {/* Seamless vignette blends into dark left sky & bottom wave */}
+              <div className="absolute inset-0 bg-gradient-to-r from-[#12070B] via-[#12070B]/65 via-30% to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#12070B] via-transparent via-20% to-[#12070B]/45" />
+            </div>
+          </div>
+
+          <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
             <HeroSection />
           </div>
-          <BrushDivider toDark={false} />
+          <div className="relative z-10">
+            <BrushDivider toDark={false} />
+          </div>
         </div>
 
         {/* Band 2: About Me — Warm Washi Parchment */}
