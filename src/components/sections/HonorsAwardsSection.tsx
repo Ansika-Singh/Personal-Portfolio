@@ -3,6 +3,11 @@ import React from "react";
 
 export default function HonorsAwardsSection() {
   const awards = [
+    { src: "/achievements/build_the_ai_winners.jpg", title: "Build The AI For YOU 2026 – Best UI/UX Winner (Team Saturn Rings • Luma)" },
+    { src: "/achievements/build_the_ai_certificate.jpg", title: "Build The AI For YOU 2026 – Certificate (Team Saturn Rings)" },
+    { src: "/achievements/gdg_cit_selection.png", title: "GDG on Campus (GDSC) CIT – Technical Team Lead (Web Dev & DevOps) Selection" },
+    { src: "/achievements/techvruk_top_performer.png", title: "TechVruk – Top Performer Award (AI Agentic System Challenge)" },
+    { src: "/achievements/pw_campus_ambassador.png", title: "Physics Wallah (PW) – Official Campus Ambassador & Channel Partner" },
     { src: "/achievements/luminix26_runner.jpg", title: "LUMINIX'26 National Hackathon – 2nd Prize (1st Runner Up)" },
     { src: "/achievements/aideastorm_1.jpg", title: "AIdeastorm Hackathon 2026 Winner (1st Prize)" },
     { src: "/achievements/aideastorm_2.jpg", title: "AIdeastorm Hackathon 2026 Winner (1st Prize)" },
@@ -23,7 +28,7 @@ export default function HonorsAwardsSection() {
           Honors & Awards
         </h3>
         <p className="text-zinc-400 text-xs sm:text-sm max-w-2xl">
-          A collection of my 3x hackathon victories (including 2nd Prize at LUMINIX'26 and 1st Prize at AIdeastorm '26), internship excellence awards, and notable achievements.
+          A collection of my 5x hackathon victories (including 1st Prize at AIdeastorm '26, 2nd Prize at LUMINIX'26, and Best UI/UX for Luma with Team Saturn Rings at Build The AI For YOU '26), campus leadership selections, ambassador recognitions, and internship excellence awards.
         </p>
       </div>
 

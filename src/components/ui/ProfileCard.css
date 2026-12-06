@@ -35,6 +35,7 @@
   transform: translate3d(0, 0, 0.1px);
   position: relative;
   touch-action: pan-y;
+  width: 100%;
   max-width: 100%;
   display: flex;
   justify-content: center;
@@ -68,11 +69,12 @@
   display: grid;
   aspect-ratio: 0.718;
   border-radius: var(--card-radius);
+  clip-path: inset(0 round var(--card-radius));
+  isolation: isolate;
   position: relative;
   background-blend-mode: color-dodge, normal, normal, normal;
   animation: glow-bg 12s linear infinite;
-  box-shadow: rgba(0, 0, 0, 0.8) calc((var(--pointer-from-left) * 10px) - 3px)
-    calc((var(--pointer-from-top) * 20px) - 6px) 20px -5px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
   transition: transform 1s ease;
   transform: translateZ(0) rotateX(0deg) rotateY(0deg);
   background: rgba(0, 0, 0, 0.9);
@@ -93,6 +95,10 @@
 .pc-card-shell {
   position: relative;
   z-index: 1;
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  justify-content: center;
 }
 
 .pc-card * {
@@ -105,6 +111,8 @@
 .pc-inside {
   inset: 0;
   position: absolute;
+  border-radius: var(--card-radius);
+  overflow: hidden;
   background-image: var(--inner-gradient);
   background-color: rgba(0, 0, 0, 0.9);
   transform: none;
@@ -127,7 +135,7 @@
 .pc-shine::after {
   --space: 5%;
   --angle: -45deg;
-  transform: translate3d(0, 0, 1px);
+  transform: translateZ(0);
   overflow: hidden;
   z-index: 3;
   background: transparent;
@@ -235,7 +243,7 @@
 }
 
 .pc-glare {
-  transform: translate3d(0, 0, 1.1px);
+  transform: translateZ(0);
   overflow: hidden;
   background-image: radial-gradient(
     farthest-corner circle at var(--pointer-x) var(--pointer-y),
@@ -250,7 +258,6 @@
 .pc-avatar-content {
   overflow: hidden;
   border-radius: var(--card-radius);
-  transform: translateZ(2);
   backface-visibility: hidden;
 }
 

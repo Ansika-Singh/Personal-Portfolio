@@ -6,6 +6,11 @@ import { Github, Linkedin, LeetCode } from "@/components/ui/Icons";
 export default function FooterSection() {
   const achievements = [
     {
+      icon: "🎨",
+      title: "Best UI/UX Winner",
+      event: "Build The AI For YOU 2026 (Luma • Team Saturn Rings)",
+    },
+    {
       icon: "🥈",
       title: "2nd Prize / 1st Runner Up",
       event: "LUMINIX'26 National Hackathon (UnifyTalk)",
@@ -14,6 +19,11 @@ export default function FooterSection() {
       icon: "🏆",
       title: "1st Prize",
       event: "AIdeastorm Hackathon 2026 (UnifyTalk)",
+    },
+    {
+      icon: "⭐",
+      title: "Top Performer Award",
+      event: "TechVruk AI Agentic System Challenge (2026)",
     },
     {
       icon: "🌐",
@@ -29,6 +39,11 @@ export default function FooterSection() {
       icon: "🚀",
       title: "Selected Participant",
       event: "Infosys Springboard Pragati Cohort 8 (2026)",
+    },
+    {
+      icon: "🎓",
+      title: "PW Campus Ambassador",
+      event: "Physics Wallah Official Channel Partner (2026)",
     }
   ];
 

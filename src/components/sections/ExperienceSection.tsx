@@ -1,11 +1,74 @@
 "use client";
-import React from "react";
-import { Briefcase, Calendar, MapPin, Code2 } from "lucide-react";
+import React, { useState } from "react";
+import { Briefcase, Calendar, MapPin, X, Maximize2 } from "lucide-react";
+
+interface ExperienceItem {
+  id: string;
+  company: string;
+  role: string;
+  type: string;
+  date: string;
+  location: string;
+  description: string[];
+  skills: string[];
+  proofImage?: string;
+  proofLabel?: string;
+}
 
 export default function ExperienceSection() {
-  const experiences = [
+  const [selectedProof, setSelectedProof] = useState<{ src: string; label: string } | null>(null);
+
+  const experiences: ExperienceItem[] = [
     {
       id: "01",
+      company: "Google Developers Club (GDG on Campus) – CIT",
+      role: "Technical Team Lead – Web Development & DevOps",
+      type: "Campus Leadership",
+      date: "Oct 2026 – Present",
+      location: "Cambridge Institute of Technology",
+      description: [
+        "Serving as the main Technical Team Lead for Web Development and DevOps at Google Developers Club (GDG on Campus / GDSC), Cambridge Institute of Technology.",
+        "Architecting and leading campus web platforms, CI/CD automation pipelines, and cloud deployment workflows.",
+        "Mentoring student developers, organizing technical workshops, and establishing engineering best practices across club projects."
+      ],
+      skills: ["Web Development", "DevOps", "Technical Leadership", "CI/CD", "Cloud Deployment", "Mentorship"],
+      proofImage: "/achievements/gdg_cit_selection.png",
+      proofLabel: "Selection Email Screenshot – GDG on Campus, CIT"
+    },
+    {
+      id: "02",
+      company: "TechVruk",
+      role: "Technical & AI Systems Intern",
+      type: "Internship",
+      date: "Oct 2026 – Present",
+      location: "Remote",
+      description: [
+        "Earned this internship by participating in a hackathon, finishing among the Top 10 teams, and being directly contacted by TechVruk.",
+        "Awarded the Top Performer Certificate of Achievement in the AI Agentic System Challenge for exceptional creativity, high-quality content, and consistent contribution.",
+        "Building AI agentic workflows, technical research, and community-driven engineering solutions."
+      ],
+      skills: ["Agentic AI Systems", "Hackathon Top 10", "LLMs", "AI Engineering", "Technical Content"],
+      proofImage: "/achievements/techvruk_top_performer.png",
+      proofLabel: "Top Performer Certificate – TechVruk AI Agentic System Challenge"
+    },
+    {
+      id: "03",
+      company: "Physics Wallah (PW)",
+      role: "PW Campus Ambassador (Official Channel Partner)",
+      type: "Campus Ambassador",
+      date: "Sept 2026 – Present",
+      location: "Cambridge Institute of Technology / Remote",
+      description: [
+        "Recognized and enrolled as an Official PW Channel Partner under the Physics Wallah (PW) Campus Ambassador Program.",
+        "Representing Physics Wallah Ltd. on campus, promoting educational programs, courses, and learning initiatives.",
+        "Driving student outreach, community engagement, and peer mentoring across campus."
+      ],
+      skills: ["Campus Ambassador", "Community Outreach", "Student Leadership", "Public Speaking", "Mentorship"],
+      proofImage: "/achievements/pw_campus_ambassador.png",
+      proofLabel: "Official PW Channel Partner & Campus Ambassador Certificate"
+    },
+    {
+      id: "04",
       company: "Tryneu Global Solutions (OPC) Pvt. Ltd.",
       role: "AI Developer Intern",
       type: "Internship",
@@ -20,7 +83,7 @@ export default function ExperienceSection() {
       skills: ["Large Language Models (LLMs)", "RAG", "Prompt Engineering", "Machine Learning", "Model APIs", "Python"]
     },
     {
-      id: "02",
+      id: "05",
       company: "PHICSIT InfoTech Pvt. Ltd.",
       role: "Founder's Office Intern",
       type: "Internship",
@@ -34,7 +97,7 @@ export default function ExperienceSection() {
       skills: ["Business Strategy", "Operations", "Partnerships", "Research", "Execution"]
     },
     {
-      id: "03",
+      id: "06",
       company: "Open Source Connect India 2026",
       role: "Project Admin & Next.js Developer",
       type: "Open Source Leadership",
@@ -48,7 +111,7 @@ export default function ExperienceSection() {
       skills: ["Project Administration", "Next.js", "React", "Open Source", "System Design", "Community Leadership"]
     },
     {
-      id: "04",
+      id: "07",
       company: "Social Winter of Code (SWOC)",
       role: "Open Source Contributor",
       type: "Open Source",
@@ -62,7 +125,7 @@ export default function ExperienceSection() {
       skills: ["Open Source", "Git & GitHub", "React", "JavaScript", "Problem Solving", "Collaboration"]
     },
     {
-      id: "05",
+      id: "08",
       company: "One Tappe (Tappverse)",
       role: "Back End Developer",
       type: "Active Role",
@@ -76,7 +139,7 @@ export default function ExperienceSection() {
       skills: ["MERN Stack", "System Design", "REST APIs", "Node.js", "AI Integration"]
     },
     {
-      id: "06",
+      id: "09",
       company: "NoviTech R&D",
       role: "Full Stack Development Intern",
       type: "Internship",
@@ -90,7 +153,7 @@ export default function ExperienceSection() {
       skills: ["MERN Stack", "MongoDB", "Express.js", "React.js", "Node.js"]
     },
     {
-      id: "07",
+      id: "10",
       company: "DevStack Technologies",
       role: "Web Developer Intern",
       type: "Internship",
@@ -104,7 +167,7 @@ export default function ExperienceSection() {
       skills: ["HTML5", "CSS3", "JavaScript", "Responsive Design"]
     },
     {
-      id: "08",
+      id: "11",
       company: "InAmigos Foundation",
       role: "Visual Design & Content Intern",
       type: "Internship",
@@ -137,7 +200,7 @@ export default function ExperienceSection() {
       <div className="max-w-4xl mx-auto relative pb-8 sm:pb-16 md:pb-28">
         {experiences.map((exp, index) => {
           // Dynamic calculation for desktop sticky stacking
-          const topPosition = 90 + index * 54;
+          const topPosition = 80 + index * 38;
           const zIndex = 10 + index;
           
           return (
@@ -145,7 +208,7 @@ export default function ExperienceSection() {
               key={exp.id}
               style={{
                 zIndex,
-                ['--sticky-top' as any]: `${topPosition}px`
+                ['--sticky-top' as string]: `${topPosition}px`
               }}
               className={`relative md:sticky md:[top:var(--sticky-top)] transition-all duration-300 ${
                 index === experiences.length - 1 ? 'mb-0' : 'mb-6 sm:mb-10 md:mb-28'
@@ -212,6 +275,39 @@ export default function ExperienceSection() {
                     ))}
                   </ul>
 
+                  {exp.proofImage && (
+                    <div className="mb-6 sm:mb-8">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setSelectedProof({
+                            src: exp.proofImage!,
+                            label: exp.proofLabel || `${exp.company} — ${exp.role}`,
+                          })
+                        }
+                        className="group/proof flex items-center gap-3 sm:gap-4 w-full sm:w-auto text-left bg-zinc-900/70 hover:bg-zinc-900 border border-white/10 hover:border-cyan-500/50 rounded-xl p-2.5 sm:p-3 transition-all"
+                      >
+                        <div className="relative w-16 h-12 sm:w-20 sm:h-14 rounded-lg overflow-hidden border border-white/10 bg-black shrink-0">
+                          <img
+                            src={exp.proofImage}
+                            alt={exp.proofLabel || exp.company}
+                            className="w-full h-full object-cover group-hover/proof:scale-105 transition-transform duration-300"
+                            loading="lazy"
+                          />
+                        </div>
+                        <div className="flex flex-col min-w-0">
+                          <span className="text-xs sm:text-sm font-semibold text-white group-hover/proof:text-cyan-400 transition-colors truncate">
+                            {exp.proofLabel || "View Official Selection / Certificate"}
+                          </span>
+                          <span className="text-[11px] text-zinc-400 flex items-center gap-1 mt-0.5">
+                            <Maximize2 className="w-3 h-3 text-cyan-400" />
+                            Click to view screenshot / certificate
+                          </span>
+                        </div>
+                      </button>
+                    </div>
+                  )}
+
                   <div className="flex flex-wrap gap-1.5 sm:gap-2 pt-2">
                     {exp.skills.map((skill, i) => (
                       <span 
@@ -228,6 +324,39 @@ export default function ExperienceSection() {
           );
         })}
       </div>
+
+      {selectedProof && (
+        <div
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4"
+          onClick={() => setSelectedProof(null)}
+        >
+          <div
+            className="relative max-w-3xl w-full bg-zinc-950 border border-white/15 rounded-2xl p-3 sm:p-4 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between gap-4 mb-3 px-1">
+              <p className="text-xs sm:text-sm font-semibold text-cyan-400 truncate">
+                {selectedProof.label}
+              </p>
+              <button
+                type="button"
+                onClick={() => setSelectedProof(null)}
+                className="p-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                aria-label="Close preview"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="w-full max-h-[75vh] overflow-auto rounded-xl bg-black flex justify-center">
+              <img
+                src={selectedProof.src}
+                alt={selectedProof.label}
+                className="max-h-[75vh] w-auto object-contain"
+              />
+            </div>
+          </div>
+        </div>
+      )}
 
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[14vw] font-black text-white/[0.02] pointer-events-none select-none tracking-tighter">
         EXPERIENCE

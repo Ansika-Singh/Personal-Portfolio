@@ -47,7 +47,7 @@ export default function HeroSection() {
 
       {/* Summary */}
       <p className="text-zinc-400 text-sm sm:text-lg md:text-xl font-normal leading-relaxed max-w-2xl mb-8 sm:mb-12 px-3">
-        Information Science student at Cambridge Institute of Technology specializing in full-stack MERN development, System Design, DSA, and AI/ML. 3x Hackathon Winner (including 2nd Prize at LUMINIX'26 & 1st Prize at AIdeastorm '26) and Open Source Contributor.
+        Information Science student at Cambridge Institute of Technology specializing in full-stack MERN development, System Design, DSA, and AI/ML. 5x Hackathon Winner (including 1st Prize at AIdeastorm '26, 2nd Prize at LUMINIX'26, &amp; Best UI/UX for Luma at Build The AI For YOU 2026), Technical Team Lead (Web Dev &amp; DevOps) at GDG on Campus CIT, PW Campus Ambassador, and Open Source Contributor.
       </p>
 
       {/* Action Buttons */}

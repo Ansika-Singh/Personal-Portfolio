@@ -31,11 +31,11 @@ export default function AboutSection() {
               I am an Information Science student and passionate full-stack developer specializing in the MERN stack, System Design, and Data Structures & Algorithms. My mission is to architect digital experiences that are performant, scalable, and deeply accessible.
             </p>
             <p>
-              As a 3x hackathon winner (securing 2nd Prize at LUMINIX'26 and 1st Prize at AIdeastorm '26) and active open source leader—serving as Project Admin at Open Source Connect India 2026 and contributor at Social Winter of Code (SWOC)—I love solving real-world challenges with applied AI and robust architecture.
+              As a 5x hackathon winner (securing 1st Prize at AIdeastorm '26, 2nd Prize at LUMINIX'26, and Best UI/UX for Luma with Team Saturn Rings at Build The AI For YOU 2026), Technical Team Lead for Web Development &amp; DevOps at Google Developers Club (GDG on Campus – CIT), PW Campus Ambassador, and active open source leader—serving as Project Admin at Open Source Connect India 2026 and contributor at Social Winter of Code (SWOC)—I love solving real-world challenges with applied AI and robust architecture.
             </p>
             <div className="grid grid-cols-3 gap-2 sm:gap-4 mt-8 pt-6 border-t border-white/5">
               <div className="flex flex-col">
-                <span className="text-2xl sm:text-3xl font-black text-white">3x</span>
+                <span className="text-2xl sm:text-3xl font-black text-white">5x</span>
                 <span className="text-[10px] sm:text-xs font-mono text-cyan-400 uppercase tracking-wider">Hackathons Won</span>
               </div>
               <div className="flex flex-col border-l border-white/10 pl-2 sm:pl-4">
@@ -51,7 +51,7 @@ export default function AboutSection() {
         </div>
 
         {/* Card 2: Photo */}
-        <div className="flex flex-col h-full items-center justify-center relative w-full overflow-hidden py-2">
+        <div className="flex flex-col h-full items-center justify-center relative w-full py-2">
           <ProfileCard
             name="Ansika Singh"
             title="Software Engineer"
@@ -68,7 +68,7 @@ export default function AboutSection() {
                 contactSection.scrollIntoView({ behavior: "smooth" });
               }
             }}
-            behindGlowEnabled={true}
+            behindGlowEnabled={false}
             innerGradient="linear-gradient(145deg,#60496e8c 0%,#71C4FF44 100%)"
           />
         </div>

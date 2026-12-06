@@ -70,7 +70,7 @@ export default function ProfileSection() {
                 About Me
               </h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
-                Information Science student at Cambridge Institute of Technology specializing in Web Development, System Design, DSA, and AI/ML. 3x Hackathon Winner—securing 2nd Prize at LUMINIX'26 National Hackathon and 1st Prize at AIdeastorm 2026 for UnifyTalk. Open Source Project Admin at Open Source Connect India 2026 and Contributor at Social Winter of Code (SWOC). Experienced in full-stack MERN development and algorithmic problem solving on LeetCode.
+                Information Science student at Cambridge Institute of Technology specializing in Web Development, System Design, DSA, and AI/ML. 5x Hackathon Winner—securing 1st Prize at AIdeastorm 2026 and 2nd Prize at LUMINIX'26 National Hackathon for UnifyTalk, plus Best UI/UX for Luma (Team Saturn Rings) at Build The AI For YOU 2026. Technical Team Lead (Web Development &amp; DevOps) at GDG on Campus CIT, PW Campus Ambassador, Open Source Project Admin at Open Source Connect India 2026, and Contributor at Social Winter of Code (SWOC). Experienced in full-stack MERN development and algorithmic problem solving on LeetCode.
               </p>
             </GlassCard>
           </motion.div>
