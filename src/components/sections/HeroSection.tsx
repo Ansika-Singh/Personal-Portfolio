@@ -73,7 +73,7 @@ export default function HeroSection() {
             className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-[#FBCFE8] mb-4 sm:mb-5 max-w-xl leading-snug flex items-center gap-2 flex-wrap"
           >
             <SakuraIcon className="w-4 h-4 text-[#F48FB1] shrink-0" />
-            <span>Web Developer | UI/UX Designer | AI/ML Enthusiast | DevOps &amp; Content Writer</span>
+            <span>Web Developer | UI/UX Designer | AI/ML Enthusiast | DevOps | Content Writer</span>
           </motion.h2>
 
           {/* Summary */}
