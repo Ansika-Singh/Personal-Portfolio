@@ -105,17 +105,17 @@ export default function ContactSection() {
         </div>
       </div>
 
-      {/* Footer with Demon Slayer 滅 Corps Seal */}
+      {/* Footer with Slogan & Crest */}
       <footer className="mt-14 w-full flex flex-col sm:flex-row items-center justify-between gap-4 pb-6 border-t border-[#C83E59]/25 pt-8">
-        <p className="text-[#EADBC8]/70 text-xs sm:text-sm">
-          © 2026 Ansika Singh. Built with Next.js &amp; Tailwind CSS.
+        <p className="text-[#EADBC8]/80 text-xs sm:text-sm font-medium">
+          © 2026 by Ansika Singh
         </p>
-        <div className="flex items-center gap-3">
-          <span className="text-xs tracking-widest uppercase text-[#E6B88A]/85 flex items-center gap-1.5">
-            <span>Dream. Build. Inspire.</span>
-            <SakuraIcon className="w-3.5 h-3.5 text-[#F48FB1]" />
+        <div className="flex items-center gap-3 text-center sm:text-right">
+          <span className="text-xs sm:text-sm tracking-wide italic text-[#E6B88A]/95 flex items-center gap-2">
+            <span>Turning Curiosity into Code, and Ideas into Impact.</span>
+            <SakuraIcon className="w-3.5 h-3.5 text-[#F48FB1] shrink-0" />
           </span>
-          <CorpsSeal className="w-11 h-11" />
+          <CorpsSeal className="w-10 h-10 shrink-0" />
         </div>
       </footer>
     </section>

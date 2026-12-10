@@ -34,15 +34,15 @@ export default function HeroSection() {
           transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
           className="md:col-span-7 lg:col-span-7 xl:col-span-6 flex flex-col items-start text-left z-10"
         >
-          {/* Japanese Flourish + Status Badge */}
+          {/* Educational Quote + Status Badge */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
             className="flex flex-col items-start gap-2.5 mb-4 sm:mb-6"
           >
-            <span className="text-[11px] sm:text-xs tracking-[0.35em] text-[#E6B88A]/95 font-medium select-none">
-              — 夢を追い続ける —
+            <span className="text-[11px] sm:text-xs tracking-wide italic text-[#E6B88A]/95 font-medium">
+              &ldquo;Stay curious, keep learning, and build what matters.&rdquo;
             </span>
             <div className="flex items-center gap-2 bg-[#1D0B12]/90 backdrop-blur-lg border border-[#C83E59]/50 px-3.5 sm:px-4 py-1.5 rounded-full max-w-full shadow-[0_0_20px_rgba(225,29,72,0.22)]">
               <span className="relative flex h-2.5 w-2.5 shrink-0">

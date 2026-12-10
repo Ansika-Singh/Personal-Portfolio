@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Briefcase, Calendar, MapPin, X, Maximize2 } from "lucide-react";
 import { SakuraIcon } from "@/components/ui/DemonSlayerMotifs";
 
@@ -18,6 +18,8 @@ interface ExperienceItem {
 
 export default function ExperienceSection() {
   const [selectedProof, setSelectedProof] = useState<{ src: string; label: string } | null>(null);
+  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const [cardOpacities, setCardOpacities] = useState<number[]>([]);
 
   const experiences: ExperienceItem[] = [
     {
@@ -33,8 +35,8 @@ export default function ExperienceSection() {
         "Mentoring student developers, organizing technical workshops, and establishing engineering best practices across club projects."
       ],
       skills: ["Web Development", "DevOps", "Technical Leadership", "CI/CD", "Cloud Deployment", "Mentorship"],
-      proofImage: "/achievements/gdg_cit_selection.png",
-      proofLabel: "Selection Email Screenshot – GDG on Campus, CIT"
+      proofImage: "/achievements/gdg_cit_selection.jpg",
+      proofLabel: "Official Lead Role Selection Email – GDG on Campus, CIT"
     },
     {
       id: "02",
@@ -155,6 +157,45 @@ export default function ExperienceSection() {
     }
   ];
 
+  useEffect(() => {
+    let rafId: number | null = null;
+
+    const updateOpacities = () => {
+      rafId = null;
+      const w = window.innerWidth;
+      const stickyTop = w >= 768 ? 96 : w >= 640 ? 88 : 78;
+      const fadeEnd = stickyTop + 30;
+      const fadeStart = stickyTop + 190;
+
+      const nextOpacities = experiences.map((_, idx) => {
+        if (idx === experiences.length - 1) return 1;
+        const nextEl = cardRefs.current[idx + 1];
+        if (!nextEl) return 1;
+        const nextTop = nextEl.getBoundingClientRect().top;
+        if (nextTop >= fadeStart) return 1;
+        if (nextTop <= fadeEnd) return 0;
+        return (nextTop - fadeEnd) / (fadeStart - fadeEnd);
+      });
+
+      setCardOpacities(nextOpacities);
+    };
+
+    const onScrollOrResize = () => {
+      if (rafId === null) {
+        rafId = requestAnimationFrame(updateOpacities);
+      }
+    };
+
+    updateOpacities();
+    window.addEventListener("scroll", onScrollOrResize, { passive: true });
+    window.addEventListener("resize", onScrollOrResize);
+    return () => {
+      window.removeEventListener("scroll", onScrollOrResize);
+      window.removeEventListener("resize", onScrollOrResize);
+      if (rafId !== null) cancelAnimationFrame(rafId);
+    };
+  }, [experiences.length]);
+
   return (
     <section id="experience" className="w-full relative mt-4 sm:mt-8 mb-4 sm:mb-8 overflow-x-clip selection:bg-[#E11D48]/30">
       <div className="mb-10 sm:mb-16 md:mb-20 flex flex-col items-center text-center px-2">
@@ -167,31 +208,41 @@ export default function ExperienceSection() {
         <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-black text-[#FFFBF5] tracking-tight mb-4">
           Professional Trajectory
         </h2>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-4 mb-3">
           <div className="h-[1.5px] w-8 sm:w-12 bg-[#E11D48]"></div>
           <p className="text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3rem] uppercase text-[#F48FB1] font-bold">
             Experience &amp; Impact
           </p>
           <div className="h-[1.5px] w-8 sm:w-12 bg-[#E6B88A]"></div>
         </div>
+        <p className="text-xs italic text-[#EADBC8]/75">
+          &ldquo;Growth begins the moment you step beyond what you already know.&rdquo;
+        </p>
       </div>
 
       <div className="w-full mx-auto relative pb-8 sm:pb-16 md:pb-24">
         {experiences.map((exp, index) => {
           const zIndex = 10 + index;
-          
+          const opacity = cardOpacities[index] ?? 1;
+          const isHidden = opacity <= 0.02;
+
           return (
             <div 
               key={exp.id}
+              ref={(el) => {
+                cardRefs.current[index] = el;
+              }}
               style={{
                 zIndex,
-                ['--card-index' as string]: index,
+                opacity,
+                visibility: isHidden ? "hidden" : "visible",
+                pointerEvents: isHidden ? "none" : "auto",
               }}
-              className={`sticky top-[calc(58px+var(--card-index)*16px)] sm:top-[calc(70px+var(--card-index)*22px)] md:top-[calc(76px+var(--card-index)*26px)] transition-all duration-300 ${
-                index === experiences.length - 1 ? 'mb-0' : 'mb-14 sm:mb-20 md:mb-24'
+              className={`sticky top-[78px] sm:top-[88px] md:top-[96px] transition-opacity duration-150 ${
+                index === experiences.length - 1 ? 'mb-0' : 'mb-24 sm:mb-32 md:mb-40'
               }`}
             >
-              <div className="relative overflow-hidden rounded-2xl bg-[#1A0B11] border border-[#C83E59]/40 shadow-[0_-10px_28px_rgba(0,0,0,0.65)] md:shadow-[0_-16px_42px_rgba(0,0,0,0.75)] transition-all duration-500 hover:border-[#F48FB1]/70 group">
+              <div className="relative overflow-hidden rounded-2xl bg-[#1A0B11] border border-[#C83E59]/40 shadow-[0_12px_36px_rgba(0,0,0,0.7)] transition-colors duration-500 hover:border-[#F48FB1]/70 group min-h-[440px] sm:min-h-[430px] flex flex-col">
                 
                 {/* Header */}
                 <div className="bg-gradient-to-r from-[#2D101B] via-[#220C14] to-[#17090E] border-b border-[#C83E59]/30 px-4 sm:px-6 md:px-10 py-3 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">

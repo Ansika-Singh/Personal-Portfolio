@@ -190,10 +190,10 @@ export function CorpsSeal({ className = "w-14 h-14" }: { className?: string }) {
   return (
     <div
       className={`inline-flex items-center justify-center rounded-full border-2 border-[#C83E59]/70 bg-[#1B0910] text-[#F8EDE3] shadow-[0_0_24px_rgba(225,29,72,0.3)] select-none ${className}`}
-      title="Demon Slayer Corps Crest — 滅"
+      title="Ansika Singh Crest"
       aria-hidden="true"
     >
-      <span className="font-serif font-black text-xl sm:text-2xl tracking-tight text-[#F48FB1]">滅</span>
+      <span className="font-serif font-black text-sm sm:text-base tracking-wider text-[#F48FB1]">AS</span>
     </div>
   );
 }

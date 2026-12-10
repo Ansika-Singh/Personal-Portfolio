@@ -17,23 +17,20 @@ export default function AboutSection() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 xl:gap-12 items-stretch">
         {/* Card 1: About Me text */}
         <div className="lg:col-span-7 xl:col-span-8 relative bg-[#FFFBF5]/90 backdrop-blur-lg border border-[#D8B4A0] rounded-2xl p-5 sm:p-8 xl:p-10 hover:-translate-y-1.5 hover:border-[#BE2B46]/60 hover:shadow-[0_14px_35px_rgba(159,18,57,0.12)] transition-all duration-300 flex flex-col h-full shadow-[0_8px_28px_rgba(120,70,60,0.08)]">
-          {/* Vertical Japanese Brush Stamp Accent */}
-          <div className="hidden sm:flex flex-col items-center gap-1 absolute top-6 right-5 text-[#9F1239]/35 font-serif font-bold text-sm select-none pointer-events-none" aria-hidden="true">
-            <SakuraIcon className="w-3.5 h-3.5 text-[#C83E59]/50 mb-1" />
-            <span>頑</span>
-            <span>張</span>
-            <span>ろ</span>
-            <span>う</span>
-          </div>
-
-          <div className="flex items-center gap-3 mb-5 sm:mb-6">
-            <div className="p-3 bg-gradient-to-br from-[#FDE8EC] via-[#F9E2D2] to-[#FCE7F3] rounded-xl text-[#9F1239] border border-[#E5B8B0]">
-              <Code2 size={24} />
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-5 sm:mb-6">
+            <div className="flex items-center gap-3">
+              <div className="p-3 bg-gradient-to-br from-[#FDE8EC] via-[#F9E2D2] to-[#FCE7F3] rounded-xl text-[#9F1239] border border-[#E5B8B0]">
+                <Code2 size={24} />
+              </div>
+              <h4 className="font-serif text-xl sm:text-2xl font-bold text-[#1E1216]">Who I Am</h4>
             </div>
-            <h4 className="font-serif text-xl sm:text-2xl font-bold text-[#1E1216]">Who I Am</h4>
+            <span className="inline-flex items-center gap-1.5 text-[11px] italic text-[#9F1239]/85 bg-[#FDF0F2] border border-[#E5B8C2] px-3 py-1 rounded-full">
+              <SakuraIcon className="w-3 h-3 text-[#C83E59] shrink-0" />
+              &ldquo;Learning never exhausts the mind.&rdquo;
+            </span>
           </div>
           
-          <div className="space-y-4 text-[#4A353B] text-sm sm:text-base xl:text-[17px] font-normal leading-relaxed flex-grow sm:pr-6">
+          <div className="space-y-4 text-[#4A353B] text-sm sm:text-base xl:text-[17px] font-normal leading-relaxed flex-grow">
             <p>
               I am an Information Science student and passionate full-stack developer specializing in the MERN stack, System Design, and Data Structures &amp; Algorithms. My mission is to architect digital experiences that are performant, scalable, and deeply accessible.
             </p>

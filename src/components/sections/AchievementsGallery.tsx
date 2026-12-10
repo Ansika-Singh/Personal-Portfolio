@@ -10,7 +10,7 @@ export default function AchievementsGallery() {
     { src: "/achievements/build_the_ai_certificate.jpg", title: "Build The AI For YOU 2026 (Team Saturn Rings)" },
     { src: "/achievements/techvruk_top_performer.png", title: "TechVruk Top Performer (AI Agentic System Challenge)" },
     { src: "/achievements/pw_campus_ambassador.png", title: "PW Campus Ambassador (Official Channel Partner)" },
-    { src: "/achievements/gdg_cit_selection.png", title: "GDG on Campus CIT – Technical Team Lead Selection" },
+    { src: "/achievements/gdg_cit_selection.jpg", title: "GDG on Campus CIT – Technical Team Lead Selection" },
     { src: "/achievements/luminix26_runner.jpg", title: "LUMINIX'26 2nd Prize (Runner Up)" },
     { src: "/achievements/HACKHAZARDS_26_Achievement_Certificate-1.png", title: "Hackhazards '26" },
     { src: "/achievements/infosys_certificate.png", title: "Infosys Pragati Cohort 8" },
