@@ -14,9 +14,9 @@ export default function AboutSection() {
     >
       <SectionHeading eyebrow="About Me" title="About Me" />
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 xl:gap-12 items-stretch">
         {/* Card 1: About Me text */}
-        <div className="lg:col-span-7 relative bg-[#FFFBF5]/90 backdrop-blur-lg border border-[#D8B4A0] rounded-2xl p-5 sm:p-8 hover:-translate-y-1.5 hover:border-[#BE2B46]/60 hover:shadow-[0_14px_35px_rgba(159,18,57,0.12)] transition-all duration-300 flex flex-col h-full shadow-[0_8px_28px_rgba(120,70,60,0.08)]">
+        <div className="lg:col-span-7 xl:col-span-8 relative bg-[#FFFBF5]/90 backdrop-blur-lg border border-[#D8B4A0] rounded-2xl p-5 sm:p-8 xl:p-10 hover:-translate-y-1.5 hover:border-[#BE2B46]/60 hover:shadow-[0_14px_35px_rgba(159,18,57,0.12)] transition-all duration-300 flex flex-col h-full shadow-[0_8px_28px_rgba(120,70,60,0.08)]">
           {/* Vertical Japanese Brush Stamp Accent */}
           <div className="hidden sm:flex flex-col items-center gap-1 absolute top-6 right-5 text-[#9F1239]/35 font-serif font-bold text-sm select-none pointer-events-none" aria-hidden="true">
             <SakuraIcon className="w-3.5 h-3.5 text-[#C83E59]/50 mb-1" />
@@ -33,7 +33,7 @@ export default function AboutSection() {
             <h4 className="font-serif text-xl sm:text-2xl font-bold text-[#1E1216]">Who I Am</h4>
           </div>
           
-          <div className="space-y-4 text-[#4A353B] text-sm sm:text-base font-normal leading-relaxed flex-grow sm:pr-6">
+          <div className="space-y-4 text-[#4A353B] text-sm sm:text-base xl:text-[17px] font-normal leading-relaxed flex-grow sm:pr-6">
             <p>
               I am an Information Science student and passionate full-stack developer specializing in the MERN stack, System Design, and Data Structures &amp; Algorithms. My mission is to architect digital experiences that are performant, scalable, and deeply accessible.
             </p>
@@ -58,7 +58,7 @@ export default function AboutSection() {
         </div>
 
         {/* Card 2: Photo */}
-        <div className="lg:col-span-5 flex flex-col h-full items-center justify-center relative w-full py-2">
+        <div className="lg:col-span-5 xl:col-span-4 flex flex-col h-full items-center justify-center relative w-full py-2">
           <ProfileCard
             name="Ansika Singh"
             title="Software Engineer"

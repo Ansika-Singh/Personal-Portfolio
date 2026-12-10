@@ -19,7 +19,7 @@ export default function ContactSection() {
       id="contact"
       className="w-full relative flex flex-col items-center"
     >
-      <div className="w-full max-w-4xl bg-[#1C0B12]/90 backdrop-blur-lg border border-[#C83E59]/40 rounded-3xl p-5 sm:p-8 md:p-12 shadow-[0_18px_48px_rgba(0,0,0,0.6)] relative overflow-hidden">
+      <div className="w-full bg-[#1C0B12]/90 backdrop-blur-lg border border-[#C83E59]/40 rounded-3xl p-5 sm:p-8 md:p-12 xl:p-14 shadow-[0_18px_48px_rgba(0,0,0,0.6)] relative overflow-hidden">
         {/* Ambient background glow inside the container */}
         <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(225,29,72,0.22)_0%,transparent_65%)] -z-10 blur-3xl"></div>
         <div className="absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-[radial-gradient(circle,rgba(230,184,138,0.16)_0%,transparent_65%)] -z-10 blur-3xl"></div>
@@ -30,47 +30,49 @@ export default function ContactSection() {
             <span>Connect</span>
           </div>
           <h3 className="font-serif text-2xl sm:text-4xl md:text-5xl font-black text-[#FFFBF5] tracking-tight mb-2 sm:mb-4">Let&apos;s Connect</h3>
-          <p className="text-[#EADBC8]/85 text-xs sm:text-base max-w-lg mx-auto">
+          <p className="text-[#EADBC8]/85 text-xs sm:text-base max-w-2xl mx-auto">
             Whether you have a question, a project idea, or just want to say hi, my inbox is always open.
           </p>
         </div>
 
-        <div className="flex flex-col items-center justify-center">
+        <div className="flex flex-col items-center justify-center w-full">
           {/* Contact Details */}
-          <div className="flex flex-col justify-center space-y-6 sm:space-y-8 w-full max-w-md bg-[#12070B]/85 p-4 sm:p-8 rounded-2xl border border-[#C83E59]/35 shadow-sm">
-            <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-[#9F1239]/30 border border-[#C83E59]/40 text-[#F48FB1] shrink-0">
-                <Mail size={20} className="sm:w-6 sm:h-6" />
+          <div className="w-full bg-[#12070B]/85 p-5 sm:p-8 xl:p-10 rounded-2xl border border-[#C83E59]/35 shadow-sm">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="p-2.5 sm:p-3 rounded-full bg-[#9F1239]/30 border border-[#C83E59]/40 text-[#F48FB1] shrink-0">
+                  <Mail size={20} className="sm:w-6 sm:h-6" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Email</h5>
+                  <a href="mailto:ansikasingh2604@gmail.com" className="text-[#FFFBF5] hover:text-[#F48FB1] text-sm sm:text-base font-medium transition-colors break-all">
+                    ansikasingh2604@gmail.com
+                  </a>
+                </div>
               </div>
-              <div className="min-w-0 flex-1">
-                <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Email</h5>
-                <a href="mailto:ansikasingh2604@gmail.com" className="text-[#FFFBF5] hover:text-[#F48FB1] text-sm sm:text-base md:text-lg font-medium transition-colors break-all">
-                  ansikasingh2604@gmail.com
-                </a>
+
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="p-2.5 sm:p-3 rounded-full bg-[#1B5E4A]/35 border border-[#34D399]/30 text-[#6EE7B7] shrink-0">
+                  <MapPin size={20} className="sm:w-6 sm:h-6" />
+                </div>
+                <div>
+                  <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Location</h5>
+                  <p className="text-[#FFFBF5] text-sm sm:text-base font-medium">Bangalore, Karnataka, India</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="p-2.5 sm:p-3 rounded-full bg-[#78350F]/35 border border-[#E6B88A]/40 text-[#E6B88A] shrink-0">
+                  <GraduationCap size={20} className="sm:w-6 sm:h-6" />
+                </div>
+                <div>
+                  <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Education</h5>
+                  <p className="text-[#FFFBF5] text-xs sm:text-sm md:text-base font-medium">B.E. Information Science, Cambridge Institute of Technology</p>
+                </div>
               </div>
             </div>
 
-            <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-[#1B5E4A]/35 border border-[#34D399]/30 text-[#6EE7B7] shrink-0">
-                <MapPin size={20} className="sm:w-6 sm:h-6" />
-              </div>
-              <div>
-                <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Location</h5>
-                <p className="text-[#FFFBF5] text-sm sm:text-base md:text-lg font-medium">Bangalore, Karnataka, India</p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-3 sm:gap-4">
-              <div className="p-2.5 sm:p-3 rounded-full bg-[#78350F]/35 border border-[#E6B88A]/40 text-[#E6B88A] shrink-0">
-                <GraduationCap size={20} className="sm:w-6 sm:h-6" />
-              </div>
-              <div>
-                <h5 className="text-[11px] sm:text-sm font-mono text-[#E6B88A] uppercase tracking-wider mb-0.5 sm:mb-1">Education</h5>
-                <p className="text-[#FFFBF5] text-xs sm:text-sm md:text-base font-medium">B.E. Information Science, Cambridge Institute of Technology</p>
-              </div>
-            </div>
-
-            <div className="pt-6 mt-2 border-t border-[#C83E59]/30 flex items-center justify-center gap-6">
+            <div className="pt-6 mt-6 border-t border-[#C83E59]/30 flex items-center justify-center gap-6">
               <a 
                 href="https://github.com/Ansika-Singh" 
                 target="_blank" 

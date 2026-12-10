@@ -73,7 +73,7 @@ export default function Home() {
           {/* Subtle Hero Ambient Sakura Petals & Breathing Moon Glow */}
           <HeroAmbientEffects />
 
-          <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+          <div className="relative z-10 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
             <HeroSection />
           </div>
           <div className="relative z-10">
@@ -84,7 +84,7 @@ export default function Home() {
         {/* Band 2: About Me — Rich Demon Slayer Washi Parchment with Kumo Clouds & Sakura */}
         <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F3E4D3] to-[#F7ECDE] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
           <WashiSectionBackdrop id="about" />
-          <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+          <div className="relative z-10 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
             <AboutSection />
           </div>
         </div>
@@ -94,7 +94,7 @@ export default function Home() {
           <BrushDivider toDark={true} />
           <div className="relative w-full py-12 sm:py-16 lg:py-20">
             <CrimsonNightBackdrop id="skills-seigaiha" />
-            <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+            <div className="relative z-10 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
               <SkillsSection />
             </div>
           </div>
@@ -104,7 +104,7 @@ export default function Home() {
         {/* Band 4: Featured Projects & Games — Rich Demon Slayer Washi Parchment */}
         <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F2E2D0] to-[#F8EFE2] text-[#1E1216] py-12 sm:py-16 lg:py-20 overflow-x-clip">
           <WashiSectionBackdrop id="projects" />
-          <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+          <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
             <ProjectsSection />
             <GameSection />
           </div>
@@ -126,7 +126,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-b from-[#12070B] via-transparent to-[#12070B]" />
             </div>
 
-            <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 overflow-x-clip">
+            <div className="relative z-10 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 overflow-x-clip">
               <ExperienceSection />
             </div>
           </div>
@@ -136,7 +136,7 @@ export default function Home() {
         {/* Band 6: Contributions, Honors, Certifications, Personal Gallery — Rich Washi + Great Wave + Seigaiha Waves */}
         <div className="relative w-full bg-gradient-to-b from-[#F8EFE2] via-[#F2E2D0] to-[#F6ECE0] text-[#1E1216] pt-12 sm:pt-16 lg:pt-20 overflow-x-clip">
           <WashiSectionBackdrop id="gallery" showGreatWave />
-          <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 pb-10 sm:pb-14">
+          <div className="relative z-10 flex flex-col space-y-14 sm:space-y-20 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 pb-10 sm:pb-14">
             <GithubContributionsSection />
             <HonorsAwardsSection />
             <AchievementsGallery />
@@ -149,7 +149,7 @@ export default function Home() {
         <div className="relative w-full bg-gradient-to-b from-[#17090E] via-[#1C0A11] to-[#0D0508] text-[#F8EDE3] overflow-x-clip">
           <div className="relative w-full py-12 sm:py-16 lg:py-20">
             <CrimsonNightBackdrop id="footer-seigaiha" />
-            <div className="relative z-10 w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12">
+            <div className="relative z-10 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16">
               <ContactSection />
             </div>
           </div>

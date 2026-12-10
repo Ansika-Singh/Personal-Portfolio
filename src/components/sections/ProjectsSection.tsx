@@ -184,7 +184,7 @@ export default function ProjectsSection() {
             More Projects
           </span>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 sm:gap-6 items-stretch">
           {otherProjects.map((project, index) => (
             <ProjectCard key={index} project={project} />
           ))}

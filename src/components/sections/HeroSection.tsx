@@ -24,15 +24,15 @@ export default function HeroSection() {
   return (
     <section 
       id="hero"
-      className="relative w-full min-h-[580px] md:min-h-[650px] lg:min-h-[700px] flex flex-col justify-center pt-24 sm:pt-28 lg:pt-32 pb-12 sm:pb-16"
+      className="relative w-full min-h-[600px] md:min-h-[680px] lg:min-h-[740px] xl:min-h-[800px] flex flex-col justify-center pt-24 sm:pt-28 lg:pt-32 pb-12 sm:pb-16"
     >
-      <div className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 lg:gap-10 w-full">
+      <div className="grid grid-cols-1 md:grid-cols-12 items-center gap-8 lg:gap-12 w-full">
         {/* Left Column: Introduction */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-          className="md:col-span-7 lg:col-span-6 flex flex-col items-start text-left z-10"
+          className="md:col-span-7 lg:col-span-7 xl:col-span-6 flex flex-col items-start text-left z-10"
         >
           {/* Japanese Flourish + Status Badge */}
           <motion.div
@@ -58,7 +58,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.18 }}
-            className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-[#FFFBF5] tracking-tight leading-[1.05] mb-3 sm:mb-4 drop-shadow-[0_6px_24px_rgba(0,0,0,0.8)]"
+            className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5rem] font-black text-[#FFFBF5] tracking-tight leading-[1.05] mb-3 sm:mb-4 drop-shadow-[0_6px_24px_rgba(0,0,0,0.8)]"
           >
             Hi, I&apos;m <br className="hidden sm:block" />
             Ansika{" "}
@@ -70,7 +70,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.26 }}
-            className="text-sm sm:text-base md:text-lg lg:text-xl font-bold text-[#FBCFE8] mb-4 sm:mb-5 max-w-xl leading-snug flex items-center gap-2 flex-wrap"
+            className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-[22px] font-bold text-[#FBCFE8] mb-4 sm:mb-5 max-w-2xl leading-snug flex items-center gap-2 flex-wrap"
           >
             <SakuraIcon className="w-4 h-4 text-[#F48FB1] shrink-0" />
             <span>Web Developer | UI/UX Designer | AI/ML Enthusiast | DevOps | Content Writer</span>
@@ -81,7 +81,7 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.34 }}
-            className="text-[#F5E6DC] text-sm sm:text-base lg:text-[17px] font-normal leading-relaxed max-w-xl mb-7 sm:mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]"
+            className="text-[#F5E6DC] text-sm sm:text-base lg:text-[17px] xl:text-lg font-normal leading-relaxed max-w-2xl mb-7 sm:mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]"
           >
             Information Science student at Cambridge Institute of Technology specializing in full-stack MERN development, System Design, DSA, and AI/ML. 5x Hackathon Winner (including 1st Prize at AIdeastorm &apos;26, 2nd Prize at LUMINIX&apos;26, &amp; Best UI/UX for Luma at Build The AI For YOU 2026), Technical Team Lead (Web Dev &amp; DevOps) at GDG on Campus CIT, PW Campus Ambassador, and Open Source Contributor.
           </motion.p>

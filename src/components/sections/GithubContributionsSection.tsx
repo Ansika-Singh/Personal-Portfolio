@@ -46,7 +46,7 @@ export default function GithubContributionsSection() {
             <img
               alt="Ansika's GitHub contribution snake animation"
               src="https://raw.githubusercontent.com/Ansika-Singh/Ansika-Singh/output/snake.svg"
-              className="w-full max-w-4xl h-auto min-w-[460px] sm:min-w-0"
+              className="w-full max-w-6xl h-auto min-w-[460px] sm:min-w-0"
               loading="lazy"
             />
           </div>

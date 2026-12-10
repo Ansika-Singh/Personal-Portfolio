@@ -30,7 +30,7 @@ export default function PersonalGallerySection() {
         <p className="text-[#6B4F55] text-xs sm:text-sm tracking-widest uppercase -mt-4 sm:-mt-6">Behind the scenes moments</p>
       </div>
 
-      <div className="relative w-full h-[260px] sm:h-[380px] md:h-[440px] lg:h-[500px] flex justify-center items-center bg-[#FFFBF5] border border-[#D8B4A0] rounded-2xl p-2 sm:p-4 md:p-8 overflow-hidden shadow-[0_10px_30px_rgba(120,70,60,0.1)]">
+      <div className="relative w-full h-[260px] sm:h-[380px] md:h-[440px] lg:h-[500px] xl:h-[540px] flex justify-center items-center bg-[#FFFBF5] border border-[#D8B4A0] rounded-2xl p-2 sm:p-4 md:p-8 overflow-hidden shadow-[0_10px_30px_rgba(120,70,60,0.1)]">
         {/* Navigation Arrows */}
         <button 
           onClick={prevSlide}
@@ -104,7 +104,7 @@ export default function PersonalGallerySection() {
                   opacity 
                 }}
                 transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                className="absolute w-[86%] sm:w-[70%] md:w-[60%] lg:w-[55%] aspect-video rounded-xl overflow-hidden border border-[#C83E59]/40 shadow-[0_16px_38px_rgba(30,18,22,0.18)] bg-[#1A0B11] flex justify-center items-center"
+                className="absolute w-[86%] sm:w-[70%] md:w-[60%] lg:w-[55%] xl:w-[48%] aspect-video rounded-xl overflow-hidden border border-[#C83E59]/40 shadow-[0_16px_38px_rgba(30,18,22,0.18)] bg-[#1A0B11] flex justify-center items-center"
               >
                 <img
                   src={photo.src}

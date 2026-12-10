@@ -63,9 +63,9 @@
 
 .pc-card {
   width: 100%;
-  max-width: 340px;
+  max-width: clamp(300px, 26vw, 400px);
   height: auto;
-  max-height: 520px;
+  max-height: 560px;
   display: grid;
   aspect-ratio: 0.718;
   border-radius: var(--card-radius);
@@ -97,7 +97,7 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 340px;
+  max-width: clamp(300px, 26vw, 400px);
   display: flex;
   justify-content: center;
 }

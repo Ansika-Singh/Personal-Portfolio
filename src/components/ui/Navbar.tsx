@@ -33,7 +33,7 @@ export default function Navbar() {
         initial={{ y: -40, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        className="w-full max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 py-3 flex items-center justify-between gap-4"
+        className="w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 py-3 flex items-center justify-between gap-4"
       >
         <a
           href="#hero"

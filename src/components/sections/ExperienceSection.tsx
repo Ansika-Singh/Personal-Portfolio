@@ -176,7 +176,7 @@ export default function ExperienceSection() {
         </div>
       </div>
 
-      <div className="max-w-5xl w-full mx-auto relative pb-8 sm:pb-16 md:pb-24">
+      <div className="w-full mx-auto relative pb-8 sm:pb-16 md:pb-24">
         {experiences.map((exp, index) => {
           const zIndex = 10 + index;
           
